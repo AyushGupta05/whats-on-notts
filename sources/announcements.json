@@ -1003,5 +1003,46 @@
     "source": "announcement",
     "tags": [],
     "endTime": "20:40"
+  },
+  {
+    "organiser": "su-158",
+    "title": "A Moment in Time · Saturday matinee",
+    "date": "2026-12-12",
+    "time": "14:30",
+    "venue": "",
+    "url": "https://www.instagram.com/musicality.uon/p/DgLEYaMoO9N/",
+    "source": "announcement",
+    "tags": [
+      "Performance",
+      "Music"
+    ]
+  },
+  {
+    "organiser": "su-158",
+    "title": "A Moment in Time · Saturday evening",
+    "date": "2026-12-12",
+    "time": "19:30",
+    "venue": "",
+    "url": "https://www.instagram.com/musicality.uon/p/DgLEYaMoO9N/",
+    "source": "announcement",
+    "tags": [
+      "Performance",
+      "Music"
+    ]
+  },
+  {
+    "organiser": "su-127",
+    "title": "Lakes Trip 2027",
+    "date": "2027-02-19",
+    "time": "12:00",
+    "listedTime": "12:00",
+    "endDate": "2027-02-21",
+    "venue": "Muncaster Castle",
+    "url": "https://www.instagram.com/uonsubaqua/p/DgE5sVrEe08/",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10952-lakes-trip-2027",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
   }
 ]

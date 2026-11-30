@@ -25,7 +25,8 @@ today = datetime.now(ZoneInfo("Europe/London")).date()
 for oid, evidence in json.loads((PROJECT / 'sources/social.json').read_text()).items():
     group = groups.get(oid)
     if group:
-        group['instagram'] = group.get('instagram') or evidence['instagram']
+        if not group.get('instagram') or group['instagram'] == evidence.get('replacesInstagram'):
+            group['instagram'] = evidence['instagram']
         if evidence['lastActivity'] > group.get('lastActivity', ''):
             group.update(lastActivity=evidence['lastActivity'], lastActivityUrl=evidence['lastActivityUrl'])
 # Keep feed times immutable while multiple organiser notices enrich the same slot.
@@ -40,6 +41,8 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
         matches = imported_slots.get((*key, notice['listedTime']), [])
         if not matches and not notice['listedTime'] and notice.get('time'):
             matches = imported_slots.get((*key, notice['time']), [])
+            for event in matches:
+                original_times[id(event)] = notice['listedTime']
         for event in matches:
             for field in ('time', 'venue', 'endDate', 'endTime'):
                 if notice.get(field) and not event.get(field):

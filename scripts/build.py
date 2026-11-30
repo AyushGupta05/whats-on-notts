@@ -36,7 +36,7 @@ for event in data['events']:
     imported_slots.setdefault((event['url'], event['date'], event['time']), []).append(event)
 for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
     current = (notice.get('endDate') or notice['date']) >= today.isoformat()
-    if 'listingUrl' in notice and current:
+    if 'listingUrl' in notice:
         key = (notice['listingUrl'], notice['date'])
         matches = imported_slots.get((*key, notice['listedTime']), [])
         if not matches and not notice['listedTime'] and notice.get('time'):
@@ -53,7 +53,8 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
             event['announcementUrl'] = notice['url']
         # Supplements describe existing bookings. A withdrawn or rescheduled slot
         # must not be recreated at its old time from an earlier social post.
-        continue
+        if current:
+            continue
     if current and notice['organiser'] in groups:
         data['events'].append(notice)
     elif notice['date'] < today.isoformat():

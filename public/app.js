@@ -116,6 +116,11 @@ function card(e, o) {
     title,
     node("p", "meta", [o.name, e.venue].filter(Boolean).join(" · ")),
   );
+  if (e.announcementUrl && e.announcementUrl !== e.url && safeURL(e.announcementUrl)) {
+    const source = node("p", "meta");
+    source.append(link("Organiser announcement ↗", e.announcementUrl));
+    body.append(source);
+  }
   item.className = "event-card";
   item.append(body, logo(o));
   return item;

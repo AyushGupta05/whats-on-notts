@@ -45,6 +45,7 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
                     event[field] = notice[field]
             hosts = {notice['organiser'], *notice.get('cohosts', []), *event.get('cohosts', [])}
             event['cohosts'] = sorted(hosts - {event['organiser']})
+            event['tags'] = sorted(set(event['tags']).union(notice.get('tags', [])))
             event['announcementUrl'] = notice['url']
         # Supplements describe existing bookings. A withdrawn or rescheduled slot
         # must not be recreated at its old time from an earlier social post.
@@ -151,9 +152,13 @@ for e in data['events']:
     organiser = escape(groups[e['organiser']]['name'])
     source = escape(e['url'], quote=True)
     action = 'Society website ↗' if e['source'] == 'announcement' and e['url'] == groups[e['organiser']]['url'] else 'Event details &amp; booking ↗'
+    announcement_link = ''
+    post = e.get('announcementUrl', '')
+    if post != e['url'] and urlsplit(post).scheme in ('http', 'https'):
+        announcement_link = f'<p><a href="{escape(post, quote=True)}">Organiser announcement ↗</a></p>'
     tags = ' · '.join(escape(t) for t in e['tags'])
     description = f'{organiser} · {date} {time} · {venue}'
-    (ROOT / path).write_text(f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · What’s On Notts</title><meta name="description" content="{description}"><link rel="canonical" href="{canonical}"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../assets/profile.png?v=goose"></head><body><main class="detail"><a class="brand" href="../"><img src="../assets/profile.png?v=goose" alt="">What’s On Notts</a><p class="time">{date} {time}</p><h1>{title}</h1><p>{organiser}</p><p>{venue}</p><p class="meta">{tags}</p><a class="book" href="{source}">{action}</a></main></body></html>''')
+    (ROOT / path).write_text(f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · What’s On Notts</title><meta name="description" content="{description}"><link rel="canonical" href="{canonical}"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../assets/profile.png?v=goose"></head><body><main class="detail"><a class="brand" href="../"><img src="../assets/profile.png?v=goose" alt="">What’s On Notts</a><p class="time">{date} {time}</p><h1>{title}</h1><p>{organiser}</p><p>{venue}</p><p class="meta">{tags}</p><a class="book" href="{source}">{action}</a>{announcement_link}</main></body></html>''')
     items.append((path, f'{date} · {title}'))
 (ROOT / 'events.html').write_text('<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/profile.png?v=goose"><title>Event directory · What’s On Notts</title><main class="detail"><a href="./">← Campus events</a><h1>Event directory</h1><ul class="directory-list">'+''.join(f'<li><a href="{p}">{t}</a></li>' for p,t in items)+'</ul></main></html>')
 (ROOT / 'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{p}</loc></url>' for p in ['', 'events.html']+[p for p,_ in items])+'</urlset>')

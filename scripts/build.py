@@ -28,13 +28,18 @@ for oid, evidence in json.loads((PROJECT / 'sources/social.json').read_text()).i
         group['instagram'] = group.get('instagram') or evidence['instagram']
         if evidence['lastActivity'] > group.get('lastActivity', ''):
             group.update(lastActivity=evidence['lastActivity'], lastActivityUrl=evidence['lastActivityUrl'])
+# Keep feed times immutable while multiple organiser notices enrich the same slot.
+imported_slots = {}
+for event in data['events']:
+    imported_slots.setdefault((event['url'], event['date'], event['time']), []).append(event)
 for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
-    if 'listingUrl' in notice:
-        # A supplement belongs to one imported occurrence, even on repeat booking pages.
-        for event in data['events']:
-            if (event['url'], event['date'], event['time']) != (
-                    notice['listingUrl'], notice['date'], notice['listedTime']):
-                continue
+    current = (notice.get('endDate') or notice['date']) >= today.isoformat()
+    if 'listingUrl' in notice and current:
+        key = (notice['listingUrl'], notice['date'])
+        matches = imported_slots.get((*key, notice['listedTime']), [])
+        if not matches and not notice['listedTime'] and notice.get('time'):
+            matches = imported_slots.get((*key, notice['time']), [])
+        for event in matches:
             for field in ('time', 'venue', 'endTime'):
                 if notice.get(field) and not event.get(field):
                     event[field] = notice[field]
@@ -42,7 +47,7 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
             event['cohosts'] = sorted(hosts - {event['organiser']})
             event['announcementUrl'] = notice['url']
         continue
-    if (notice.get('endDate') or notice['date']) >= today.isoformat() and notice['organiser'] in groups:
+    if current and notice['organiser'] in groups:
         data['events'].append(notice)
     elif notice['date'] < today.isoformat():
         for oid in [notice['organiser'], *notice.get('cohosts', [])]:
@@ -76,7 +81,7 @@ def merge_listing(primary, other):
     hosts = set(primary.get('cohosts', [])) | set(other.get('cohosts', [])) | {other['organiser']}
     primary['cohosts'] = sorted(hosts - {primary['organiser']})
     primary['tags'] = sorted(set(primary['tags'] + other.get('tags', [])))
-    for field in ('endDate', 'endTime'):
+    for field in ('endDate', 'endTime', 'venue', 'announcementUrl'):
         if other.get(field) and not primary.get(field):
             primary[field] = other[field]
 

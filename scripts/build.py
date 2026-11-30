@@ -40,12 +40,14 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
         if not matches and not notice['listedTime'] and notice.get('time'):
             matches = imported_slots.get((*key, notice['time']), [])
         for event in matches:
-            for field in ('time', 'venue', 'endTime'):
+            for field in ('time', 'venue', 'endDate', 'endTime'):
                 if notice.get(field) and not event.get(field):
                     event[field] = notice[field]
             hosts = {notice['organiser'], *notice.get('cohosts', []), *event.get('cohosts', [])}
             event['cohosts'] = sorted(hosts - {event['organiser']})
             event['announcementUrl'] = notice['url']
+        # Supplements describe existing bookings. A withdrawn or rescheduled slot
+        # must not be recreated at its old time from an earlier social post.
         continue
     if current and notice['organiser'] in groups:
         data['events'].append(notice)

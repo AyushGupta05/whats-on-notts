@@ -29,6 +29,19 @@ for oid, evidence in json.loads((PROJECT / 'sources/social.json').read_text()).i
         if evidence['lastActivity'] > group.get('lastActivity', ''):
             group.update(lastActivity=evidence['lastActivity'], lastActivityUrl=evidence['lastActivityUrl'])
 for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
+    if 'listingUrl' in notice:
+        # A supplement belongs to one imported occurrence, even on repeat booking pages.
+        for event in data['events']:
+            if (event['url'], event['date'], event['time']) != (
+                    notice['listingUrl'], notice['date'], notice['listedTime']):
+                continue
+            for field in ('time', 'venue', 'endTime'):
+                if notice.get(field) and not event.get(field):
+                    event[field] = notice[field]
+            hosts = {notice['organiser'], *notice.get('cohosts', []), *event.get('cohosts', [])}
+            event['cohosts'] = sorted(hosts - {event['organiser']})
+            event['announcementUrl'] = notice['url']
+        continue
     if (notice.get('endDate') or notice['date']) >= today.isoformat() and notice['organiser'] in groups:
         data['events'].append(notice)
     elif notice['date'] < today.isoformat():

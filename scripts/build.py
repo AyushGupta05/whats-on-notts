@@ -30,6 +30,7 @@ for oid, evidence in json.loads((PROJECT / 'sources/social.json').read_text()).i
             group.update(lastActivity=evidence['lastActivity'], lastActivityUrl=evidence['lastActivityUrl'])
 # Keep feed times immutable while multiple organiser notices enrich the same slot.
 imported_slots = {}
+original_times = {id(event): event['time'] for event in data['events']}
 for event in data['events']:
     imported_slots.setdefault((event['url'], event['date'], event['time']), []).append(event)
 for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
@@ -142,7 +143,7 @@ pages.mkdir(exist_ok=True)
 for e in data['events']:
     if urlsplit(e['url']).scheme not in ('https', 'http'):
         continue
-    key = '\n'.join(e[k] for k in ('organiser','url','date','time'))
+    key = '\n'.join((e['organiser'], e['url'], e['date'], original_times.get(id(e), e['time'])))
     slug = hashlib.sha256(key.encode()).hexdigest()[:20]
     path = 'event/' + slug + '.html'
     canonical = BASE + path

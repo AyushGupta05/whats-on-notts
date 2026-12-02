@@ -146,14 +146,15 @@
     "organiser": "su-443",
     "title": "FAME cast showcase",
     "date": "2026-12-11",
-    "time": "",
-    "venue": "",
+    "time": "18:00",
+    "venue": "B02, Monica Partridge Building",
     "url": "https://www.instagram.com/medics.musical/reel/DgQZAYTuGiS/",
     "source": "announcement",
     "tags": [
       "Performance",
       "Music"
-    ]
+    ],
+    "endTime": "20:00"
   },
   {
     "organiser": "su-146",
@@ -242,7 +243,7 @@
     "organiser": "su-189",
     "title": "The Best Gift · International Christmas event",
     "date": "2026-11-30",
-    "time": "",
+    "time": "19:30",
     "venue": "Cornerstone Church",
     "url": "https://www.instagram.com/uon_cu/p/DgVQMTTEbGX/",
     "source": "announcement",
@@ -354,15 +355,16 @@
   },
   {
     "organiser": "su-100",
-    "title": "Ice Hockey Varsity · UoN vs NTU",
+    "title": "Ice Hockey Varsity · UoN vs NTU (student tickets sold out)",
     "date": "2027-02-15",
-    "time": "",
+    "time": "18:00",
     "venue": "",
     "url": "https://www.instagram.com/nottmmavericks/p/DgP422TsSPT/",
     "source": "announcement",
     "tags": [
       "Sport"
-    ]
+    ],
+    "announcementUrl": "https://www.instagram.com/nottmmavericks/p/DgXbKhZsjpW/"
   },
   {
     "organiser": "su-315",
@@ -448,7 +450,7 @@
     "title": "K-pop dance class · Made My Night",
     "date": "2026-12-01",
     "time": "16:00",
-    "venue": "",
+    "venue": "Portland Dance Studio",
     "url": "https://www.instagram.com/uonkpop/p/DgSh0jKotHy/",
     "source": "announcement",
     "tags": [
@@ -542,8 +544,8 @@
     "organiser": "su-357",
     "title": "Philosophy Society Christmas bar crawl",
     "date": "2026-12-04",
-    "time": "",
-    "venue": "Finishes at Ocean",
+    "time": "20:00",
+    "venue": "The Organ Grinder, then Raglan Road, Bierkeller, Oz Bar and Ocean",
     "url": "https://www.instagram.com/uon.philosophysoc/p/DgK7Z50t9Rm/",
     "source": "announcement",
     "tags": [
@@ -796,27 +798,32 @@
     "organiser": "su-461",
     "title": "Baby blankets and Christmas cards · Part 2",
     "date": "2026-12-03",
-    "time": "",
-    "venue": "",
+    "time": "18:00",
+    "venue": "A5",
     "url": "https://www.instagram.com/nottsjuniors/p/DgQKMx2RDGK/",
     "source": "announcement",
     "tags": [
       "Workshop",
       "Fundraising"
+    ],
+    "endTime": "20:00",
+    "cohosts": [
+      "su-685"
     ]
   },
   {
     "organiser": "su-160",
     "title": "Injury prevention for dancers with Ellie Mayhew",
     "date": "2026-12-01",
-    "time": "",
-    "venue": "",
+    "time": "18:00",
+    "venue": "B02, Monica Partridge Building",
     "url": "https://www.instagram.com/nudance_/p/DgH-wEmIn3U/",
     "source": "announcement",
     "tags": [
       "Dance",
       "Workshop"
-    ]
+    ],
+    "endTime": "19:30"
   },
   {
     "organiser": "su-121",
@@ -860,14 +867,15 @@
     "organiser": "su-492",
     "title": "Women in Surgery freshers’ conference",
     "date": "2026-12-05",
-    "time": "",
+    "time": "09:30",
     "venue": "C33, Queen’s Medical Centre, Nottingham",
     "url": "https://www.instagram.com/uon_wins/p/DgKf27qIfR9/",
     "source": "announcement",
     "tags": [
       "Careers",
       "Talk"
-    ]
+    ],
+    "endTime": "13:00"
   },
   {
     "organiser": "su-241",
@@ -1009,26 +1017,30 @@
     "title": "A Moment in Time · Saturday matinee",
     "date": "2026-12-12",
     "time": "14:30",
-    "venue": "",
+    "venue": "Great Hall, Trent Building",
     "url": "https://www.instagram.com/musicality.uon/p/DgLEYaMoO9N/",
     "source": "announcement",
     "tags": [
       "Performance",
       "Music"
-    ]
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10953-a-moment-in-time-musicality-s-winter-showcase",
+    "listedTime": "14:30"
   },
   {
     "organiser": "su-158",
     "title": "A Moment in Time · Saturday evening",
     "date": "2026-12-12",
     "time": "19:30",
-    "venue": "",
+    "venue": "Great Hall, Trent Building",
     "url": "https://www.instagram.com/musicality.uon/p/DgLEYaMoO9N/",
     "source": "announcement",
     "tags": [
       "Performance",
       "Music"
-    ]
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10953-a-moment-in-time-musicality-s-winter-showcase",
+    "listedTime": "19:30"
   },
   {
     "organiser": "su-127",
@@ -1044,5 +1056,1146 @@
     "tags": [
       "Social"
     ]
+  },
+  {
+    "organiser": "su-409",
+    "title": "Vet Ball 2027",
+    "date": "2027-01-08",
+    "time": "",
+    "venue": "The Athena",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/DgNQE5niMeR/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-120",
+    "title": "Summer Sail · Croatia flotilla",
+    "date": "2027-06-12",
+    "time": "",
+    "venue": "Croatia",
+    "url": "https://www.instagram.com/uonsailing/p/DgIUHi5tVBI/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Travel"
+    ],
+    "endDate": "2027-06-18"
+  },
+  {
+    "organiser": "su-500",
+    "title": "Christmas crafts · Week one",
+    "date": "2026-12-01",
+    "time": "18:00",
+    "venue": "B06, Lecture Block, Sutton Bonington",
+    "url": "https://www.instagram.com/sbartsoc/p/DgK4HOwCTCn/",
+    "source": "announcement",
+    "tags": [
+      "Arts",
+      "Workshop"
+    ],
+    "endTime": "19:30"
+  },
+  {
+    "organiser": "su-500",
+    "title": "Christmas crafts · Week two",
+    "date": "2026-12-08",
+    "time": "18:00",
+    "venue": "B06, Lecture Block, Sutton Bonington",
+    "url": "https://www.instagram.com/sbartsoc/p/DgK4HOwCTCn/",
+    "source": "announcement",
+    "tags": [
+      "Arts",
+      "Workshop"
+    ],
+    "endTime": "19:30"
+  },
+  {
+    "organiser": "su-166",
+    "title": "Late Night Lindy × UoN festive swing dance social",
+    "date": "2026-12-05",
+    "time": "19:00",
+    "venue": "Clawson Lodge, Mansfield Road, Sherwood",
+    "url": "https://www.instagram.com/uonswingsoc/p/DgLRPsTIYNg/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-771",
+    "title": "Tibet Society × Muay Thai taster session",
+    "date": "2026-12-02",
+    "time": "14:00",
+    "venue": "Dojo, David Ross Sports Village",
+    "url": "https://www.instagram.com/uontibetsoc/p/DgTNSuSAtxB/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "16:00",
+    "cohosts": [
+      "su-135"
+    ]
+  },
+  {
+    "organiser": "su-334",
+    "title": "Civil engineering consultancy with Mott MacDonald Bentley",
+    "date": "2026-12-09",
+    "time": "13:30",
+    "venue": "A22, Pope Building",
+    "url": "https://www.instagram.com/uoncivsoc/p/DgOQkUao7lR/",
+    "source": "announcement",
+    "tags": [
+      "Careers",
+      "Talk"
+    ],
+    "endTime": "15:00"
+  },
+  {
+    "organiser": "su-425",
+    "title": "Winter in Motion · SB Dance winter showcase",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "venue": "The Barn, Sutton Bonington · doors at 18:30",
+    "url": "https://studentliving.nottingham.ac.uk/event/29085490/resxsb-dance-gather-for-winter-in-motion/2026-12-03",
+    "source": "announcement",
+    "tags": [
+      "Performance",
+      "Dance"
+    ],
+    "cohosts": [
+      "resx"
+    ],
+    "announcementUrl": "https://www.instagram.com/sbdance_soc/p/DgPX3gix1Ok/"
+  },
+  {
+    "organiser": "su-34",
+    "title": "MedSoc ice skating social",
+    "date": "2026-12-02",
+    "time": "19:00",
+    "venue": "Motorpoint Arena, Nottingham",
+    "url": "https://www.instagram.com/nottsmedsoc/p/DgQFJDgga1r/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-326",
+    "title": "AEE × CivSoc wine and cheese night",
+    "date": "2026-12-05",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonaeesoc/p/DgF1pEZIQhU/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "cohosts": [
+      "su-334"
+    ]
+  },
+  {
+    "organiser": "su-160",
+    "title": "NU Dance Christmas Ball afterparty",
+    "date": "2026-12-08",
+    "time": "",
+    "venue": "Pepper Rocks Bar",
+    "url": "https://www.instagram.com/nudance_/p/DgK7dlWowGp/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-409",
+    "title": "FAVS cow signalling workshop",
+    "date": "2026-12-01",
+    "time": "17:00",
+    "venue": "A29, Sutton Bonington",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/DgNPARPiJ8i/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ]
+  },
+  {
+    "organiser": "su-409",
+    "title": "Infertile · Documentary screening and Q&A with Richard Lea",
+    "date": "2026-12-02",
+    "time": "17:30",
+    "venue": "A30, Sutton Bonington",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/DgNPARPiJ8i/",
+    "source": "announcement",
+    "tags": [
+      "Film",
+      "Talk"
+    ]
+  },
+  {
+    "organiser": "su-409",
+    "title": "SAVS × Surg talk · Surgical decision making in emergencies",
+    "date": "2026-12-03",
+    "time": "17:30",
+    "venue": "A29, Sutton Bonington",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/DgNPARPiJ8i/",
+    "source": "announcement",
+    "tags": [
+      "Talk"
+    ]
+  },
+  {
+    "organiser": "su-409",
+    "title": "FAVS talk · Parasite 101",
+    "date": "2026-12-07",
+    "time": "17:00",
+    "venue": "A29, Sutton Bonington",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/DgNPARPiJ8i/",
+    "source": "announcement",
+    "tags": [
+      "Talk"
+    ]
+  },
+  {
+    "organiser": "su-409",
+    "title": "NEVS talk · Redwings scoping (sign-up only)",
+    "date": "2026-12-07",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/DgNPARPiJ8i/",
+    "source": "announcement",
+    "tags": [
+      "Talk"
+    ]
+  },
+  {
+    "organiser": "su-384",
+    "title": "SB Badminton Christmas meal",
+    "date": "2026-12-02",
+    "time": "19:30",
+    "venue": "Toby Carvery, Loughborough, LE11 3HU",
+    "url": "https://www.instagram.com/sbbadminton/p/DgI1oqhuGSX/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-342",
+    "title": "EnviSci Step Into Christmas social",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "venue": "Finishes at Ocean",
+    "url": "https://www.instagram.com/uonenvisci/p/DgK_2katnyT/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-391",
+    "title": "SB Mixed Lacrosse Christmas curry",
+    "date": "2026-11-30",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sb.mixedlacrosse/p/DgQdlgORvyU/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-391",
+    "title": "SB Mixed Lacrosse · Kinky Christmas",
+    "date": "2026-12-04",
+    "time": "22:30",
+    "venue": "",
+    "url": "https://www.instagram.com/sb.mixedlacrosse/p/DgQdlgORvyU/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10934-kinky-christmas",
+    "listedTime": "22:30"
+  },
+  {
+    "organiser": "su-391",
+    "title": "SB Mixed Lacrosse vs Warwick (home)",
+    "date": "2026-12-06",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sb.mixedlacrosse/p/DgQdlgORvyU/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-171",
+    "title": "First-year contract moot finals",
+    "date": "2026-12-04",
+    "time": "14:00",
+    "venue": "Nottingham Trent University law room",
+    "url": "https://www.instagram.com/uonmootingsoc/p/DgKSoCKsYSA/",
+    "source": "announcement",
+    "tags": [
+      "Competition",
+      "Careers"
+    ],
+    "endTime": "16:00"
+  },
+  {
+    "organiser": "su-189",
+    "title": "Equip",
+    "date": "2026-12-01",
+    "time": "19:30",
+    "venue": "A13, Pope Building",
+    "url": "https://www.instagram.com/uon_cu/p/DgVQMTTEbGX/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-189",
+    "title": "First Contact",
+    "date": "2026-12-01",
+    "time": "11:00",
+    "venue": "Portland Building",
+    "url": "https://www.instagram.com/uon_cu/p/DgVQMTTEbGX/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ],
+    "endTime": "13:00"
+  },
+  {
+    "organiser": "su-189",
+    "title": "First Contact",
+    "date": "2026-12-03",
+    "time": "11:00",
+    "venue": "Portland Building",
+    "url": "https://www.instagram.com/uon_cu/p/DgVQMTTEbGX/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ],
+    "endTime": "13:00"
+  },
+  {
+    "organiser": "su-189",
+    "title": "Christian Union prayer meeting",
+    "date": "2026-12-04",
+    "time": "13:15",
+    "venue": "Chapel",
+    "url": "https://www.instagram.com/uon_cu/p/DgVQMTTEbGX/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-189",
+    "title": "NUCU Netball vs NUCUFC · Football match",
+    "date": "2026-12-05",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uon_cu/p/DgVQMTTEbGX/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-241",
+    "title": "ACS Friendsmas and cook-off",
+    "date": "2026-12-04",
+    "time": "19:00",
+    "venue": "Fusion Students, 1 King Edward Street, Nottingham",
+    "url": "https://www.instagram.com/uonacs/p/DgVWz1hjY-q/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-153",
+    "title": "Debating workshop · Complex motion types",
+    "date": "2026-11-30",
+    "time": "18:00",
+    "venue": "D04, Monica Partridge Building",
+    "url": "https://www.instagram.com/uondebatingunion/p/DgVYxrqtk2w/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "20:30"
+  },
+  {
+    "organiser": "su-596",
+    "title": "It’s not too late · Spring weeks and summer internships in finance",
+    "date": "2026-12-01",
+    "time": "18:00",
+    "venue": "B62, Law and Social Sciences Building, University Park",
+    "url": "https://www.instagram.com/uonhedgefundsociety/p/DgX2Qs1iN_J/",
+    "source": "announcement",
+    "tags": [
+      "Careers",
+      "Talk"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-192",
+    "title": "Chill & Chai quiz night",
+    "date": "2026-12-01",
+    "time": "19:00",
+    "venue": "C33, Exchange Building, Jubilee Campus",
+    "url": "https://www.instagram.com/nottshindusoc/p/DgVzjG1s25j/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-185",
+    "title": "Ahlulbayt Society laser tag · Sisters’ session",
+    "date": "2026-12-02",
+    "time": "17:30",
+    "venue": "Laser Tag Nottingham, 22 Cranbrook Street",
+    "url": "https://www.instagram.com/nottinghamabsoc/p/DgVNqpJtfkk/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-185",
+    "title": "Ahlulbayt Society laser tag · Brothers’ session",
+    "date": "2026-12-02",
+    "time": "18:30",
+    "venue": "Laser Tag Nottingham, 22 Cranbrook Street",
+    "url": "https://www.instagram.com/nottinghamabsoc/p/DgVNqpJtfkk/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-152",
+    "title": "Creative writing workshop · Literary techniques",
+    "date": "2026-12-02",
+    "time": "19:00",
+    "venue": "B38a, Trent Building",
+    "url": "https://www.instagram.com/uoncreativewriting/p/DgXyYiVuwdx/",
+    "source": "announcement",
+    "tags": [
+      "Arts",
+      "Workshop"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-152",
+    "title": "Coffeeshop critique",
+    "date": "2026-12-05",
+    "time": "13:00",
+    "venue": "Portland Coffee",
+    "url": "https://www.instagram.com/uoncreativewriting/p/DgXyYiVuwdx/",
+    "source": "announcement",
+    "tags": [
+      "Arts",
+      "Workshop"
+    ],
+    "endTime": "15:00"
+  },
+  {
+    "organiser": "su-262",
+    "title": "Irish Society · 12 pubs of Christmas",
+    "date": "2026-12-07",
+    "time": "18:30",
+    "venue": "Starts at Lloyds Wetherspoons",
+    "url": "https://www.instagram.com/uonirishsoc/p/DgXK6BYNFV0/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "Qur’anic Arabic class",
+    "date": "2026-12-01",
+    "time": "18:30",
+    "venue": "Portland prayer rooms",
+    "url": "https://www.instagram.com/nottsisoc/p/DgXl8YkCEiI/",
+    "source": "announcement",
+    "tags": [
+      "Faith",
+      "Workshop"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-272",
+    "title": "Malaysian Society family board games night",
+    "date": "2026-12-05",
+    "time": "16:00",
+    "venue": "C14, Monica Partridge Building",
+    "url": "https://www.instagram.com/nottsmsociety/p/DgX3Y2YoepV/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-357",
+    "title": "Drink and Think",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "venue": "Sir John Borlase Warren",
+    "url": "https://www.instagram.com/uon.philosophysoc/p/DgXX0QotAjn/",
+    "source": "announcement",
+    "tags": [
+      "Social",
+      "Discussion"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-404",
+    "title": "Agrics Society Christmas meal",
+    "date": "2026-12-02",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sb_agrics/p/DgXwT5RIChK/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-404",
+    "title": "Agrics pub social at the Red Lion",
+    "date": "2026-12-07",
+    "time": "",
+    "venue": "Red Lion",
+    "url": "https://www.instagram.com/sb_agrics/p/DgXwT5RIChK/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-252",
+    "title": "Cypriot and Greek Society closing house party",
+    "date": "2026-12-04",
+    "time": "22:00",
+    "venue": "Frontage Cinema Room",
+    "url": "https://www.instagram.com/cypriotgreeknotts/p/DgVzzZQtPIq/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-236",
+    "title": "Filmmaking Society table read",
+    "date": "2026-12-01",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonfilmmaking/p/DgXsocCISvv/",
+    "source": "announcement",
+    "tags": [
+      "Film",
+      "Workshop"
+    ]
+  },
+  {
+    "organiser": "su-236",
+    "title": "Filmmaking Society film session",
+    "date": "2026-12-07",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonfilmmaking/p/DgXsocCISvv/",
+    "source": "announcement",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "organiser": "su-236",
+    "title": "Filmmaking Society Christmas bonanza",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonfilmmaking/p/DgXsocCISvv/",
+    "source": "announcement",
+    "tags": [
+      "Film",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-454",
+    "title": "Medics women’s football sign-painting social",
+    "date": "2026-12-03",
+    "time": "18:00",
+    "venue": "C14, Monica Partridge Building",
+    "url": "https://www.instagram.com/numfc_ladies/p/DgV-iKoIndj/",
+    "source": "announcement",
+    "tags": [
+      "Social",
+      "Arts"
+    ],
+    "endTime": "20:30"
+  },
+  {
+    "organiser": "su-597",
+    "title": "Psychedelic Research Society EGM, pub social and bowling",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "venue": "Meet at Tap & Tumbler",
+    "url": "https://www.instagram.com/uonpsychedelicsoc/p/DgXi-sEOcvX/",
+    "source": "announcement",
+    "tags": [
+      "Social",
+      "Meeting"
+    ]
+  },
+  {
+    "organiser": "su-177",
+    "title": "Public speaking · Surprise training session",
+    "date": "2026-12-01",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uon_public_speaking/p/DgV6yaMA1XF/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ]
+  },
+  {
+    "organiser": "su-177",
+    "title": "Public Speaking Society ice rink social",
+    "date": "2026-12-03",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uon_public_speaking/p/DgV6yaMA1XF/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-177",
+    "title": "Public Speaking Society Christmas session",
+    "date": "2026-12-08",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uon_public_speaking/p/DgV6yaMA1XF/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-595",
+    "title": "Ukrainian Society varenyky workshop",
+    "date": "2026-12-04",
+    "time": "18:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uon.ua.soc/p/DgX1ymbI4hZ/",
+    "source": "announcement",
+    "tags": [
+      "Workshop",
+      "Food"
+    ]
+  },
+  {
+    "organiser": "su-390",
+    "title": "SB Mixed Hockey training",
+    "date": "2026-12-01",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbmixedhockey/p/DgXV7_2IHhh/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "20:30"
+  },
+  {
+    "organiser": "su-390",
+    "title": "SB Mixed Hockey training",
+    "date": "2026-12-03",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbmixedhockey/p/DgXV7_2IHhh/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "20:30"
+  },
+  {
+    "organiser": "su-390",
+    "title": "SB Mixed Hockey training",
+    "date": "2026-12-08",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbmixedhockey/p/DgXV7_2IHhh/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "20:30"
+  },
+  {
+    "organiser": "su-390",
+    "title": "SB Mixed Hockey training",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbmixedhockey/p/DgXV7_2IHhh/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "20:30"
+  },
+  {
+    "organiser": "su-390",
+    "title": "SB Mixed Hockey vs Hermitage (home)",
+    "date": "2026-12-05",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbmixedhockey/p/DgXV7_2IHhh/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-390",
+    "title": "SB Mixed Hockey vs Rutland Oaks (home)",
+    "date": "2026-12-12",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbmixedhockey/p/DgXV7_2IHhh/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "Islamic Society brothers’ wrestling",
+    "date": "2026-12-02",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsisoc/p/DgVyiaiC76O/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "Islamic Society Seerah halaqah",
+    "date": "2026-12-03",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsisoc/p/DgVyiaiC76O/",
+    "source": "announcement",
+    "tags": [
+      "Faith",
+      "Talk"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "Islamic Society brothers’ perfume and thrift event",
+    "date": "2026-12-04",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsisoc/p/DgVyiaiC76O/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "Islamic Society casual football",
+    "date": "2026-12-05",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsisoc/p/DgVyiaiC76O/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "Islamic Society brothers’ football screening",
+    "date": "2026-12-06",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsisoc/p/DgVyiaiC76O/",
+    "source": "announcement",
+    "tags": [
+      "Social",
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun club runs · 3 km and 5 km groups",
+    "date": "2026-12-01",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/recrunuon/p/DgXSLlPhkBL/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun club runs · 3 km to 10 km",
+    "date": "2026-12-03",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/recrunuon/p/DgXSLlPhkBL/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun at Wollaton Hall parkrun",
+    "date": "2026-12-05",
+    "time": "09:00",
+    "venue": "Meet by the car park, Wollaton Hall · first-timers’ briefing 08:45",
+    "url": "https://www.instagram.com/recrunuon/p/DgXSLlPhkBL/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun at the University of Nottingham Santa Run",
+    "date": "2026-12-06",
+    "time": "10:00",
+    "venue": "David Ross Sports Village · meet at 09:45",
+    "url": "https://www.eventbrite.co.uk/e/santa-run-2026-tickets-1996106698870",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "12:00",
+    "announcementUrl": "https://www.instagram.com/recrunuon/p/DgXSLlPhkBL/"
+  },
+  {
+    "organiser": "su-118",
+    "title": "Hartpury vs UoN Rugby 1s (away)",
+    "date": "2026-12-02",
+    "time": "18:30",
+    "venue": "",
+    "url": "https://www.instagram.com/unruc/p/DgX54mPDZHt/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-118",
+    "title": "UoN Rugby 2s vs St Andrews 1s (home)",
+    "date": "2026-12-02",
+    "time": "13:00",
+    "venue": "",
+    "url": "https://www.instagram.com/unruc/p/DgX54mPDZHt/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-118",
+    "title": "Birmingham 2s vs UoN Rugby 3s (away)",
+    "date": "2026-12-02",
+    "time": "13:30",
+    "venue": "",
+    "url": "https://www.instagram.com/unruc/p/DgX54mPDZHt/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-118",
+    "title": "UoN Archers vs West Bridgford (home)",
+    "date": "2026-12-05",
+    "time": "14:15",
+    "venue": "",
+    "url": "https://www.instagram.com/unruc/p/DgX54mPDZHt/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-401",
+    "title": "SB Tennis coaching",
+    "date": "2026-12-02",
+    "time": "14:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbtennissociety/p/DgXihg6C6GN/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "15:00"
+  },
+  {
+    "organiser": "su-401",
+    "title": "SB Tennis club session",
+    "date": "2026-12-02",
+    "time": "15:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbtennissociety/p/DgXihg6C6GN/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "16:00"
+  },
+  {
+    "organiser": "su-401",
+    "title": "SB Tennis Christmas meal",
+    "date": "2026-12-03",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbtennissociety/p/DgXihg6C6GN/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-401",
+    "title": "SB Tennis club session",
+    "date": "2026-12-09",
+    "time": "14:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbtennissociety/p/DgXihg6C6GN/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "16:00"
+  },
+  {
+    "organiser": "su-401",
+    "title": "SB Tennis Christmas Just Play",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "venue": "",
+    "url": "https://www.instagram.com/sbtennissociety/p/DgXihg6C6GN/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-720",
+    "title": "Elephant Welfare Project at Kegworth Christmas Market",
+    "date": "2026-12-06",
+    "time": "12:30",
+    "venue": "Kegworth Market Place, Derby Road",
+    "url": "https://www.instagram.com/elephantwelfareproject/p/DgXIfSlxzcB/",
+    "source": "announcement",
+    "tags": [
+      "Fundraising",
+      "Social"
+    ],
+    "endTime": "16:30"
+  },
+  {
+    "organiser": "su-46",
+    "title": "URN Christmas special · Live broadcast",
+    "date": "2026-12-02",
+    "time": "08:00",
+    "venue": "On air with University Radio Nottingham",
+    "url": "https://www.instagram.com/urn1350/p/DgXiKf-h7wm/",
+    "source": "announcement",
+    "tags": [
+      "Music",
+      "Performance"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-46",
+    "title": "URN Christmas social",
+    "date": "2026-12-02",
+    "time": "19:00",
+    "venue": "The Beeston Social",
+    "url": "https://www.instagram.com/urn1350/p/DgXiKf-h7wm/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "endTime": "23:00"
+  },
+  {
+    "organiser": "su-309",
+    "title": "Model UN · COVID-19 pandemic simulation",
+    "date": "2026-12-01",
+    "time": "18:30",
+    "venue": "B63, Law and Social Sciences Building, north entrance · Q&A from 18:00",
+    "url": "https://www.instagram.com/nottsmun/p/DgXNe5LxYgb/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-71",
+    "title": "Archery Christmas Dinner",
+    "date": "2026-12-06",
+    "time": "18:00",
+    "venue": "Las Iguanas",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11021-archery-christmas-dinner",
+    "listedTime": "18:00",
+    "url": "https://www.instagram.com/uon_archery/p/DgVK9oBRVgE/",
+    "tags": [],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-754",
+    "title": "Applications Session",
+    "date": "2026-12-03",
+    "time": "15:00",
+    "venue": "C14, Pope Building",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10975-applications-session",
+    "listedTime": "15:00",
+    "url": "https://www.instagram.com/nl2l_uon/p/DgXE1FKROVc/",
+    "tags": [],
+    "source": "announcement",
+    "endTime": "17:00"
+  },
+  {
+    "organiser": "su-116",
+    "title": "Bakewell Sunday Hike 06 12 2026",
+    "date": "2026-12-06",
+    "time": "09:00",
+    "venue": "Bakewell",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10985-bakewell-sunday-hike-06-12-2026",
+    "listedTime": "09:00",
+    "url": "https://www.instagram.com/uon_rambling_hiking/p/DgXz3y9DfeZ/",
+    "tags": [],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-744",
+    "date": "2026-12-02",
+    "time": "18:30",
+    "title": "Why church and all the rituals? Scripture, tradition and Eucharist",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgWBnBgCE37/",
+    "tags": [
+      "Faith",
+      "Discussion"
+    ],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-744",
+    "date": "2026-12-03",
+    "time": "17:00",
+    "title": "Evening prayer",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgWBnBgCE37/",
+    "tags": [
+      "Faith"
+    ],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-744",
+    "date": "2026-12-04",
+    "time": "10:00",
+    "title": "Morning prayer",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgWBnBgCE37/",
+    "tags": [
+      "Faith"
+    ],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-744",
+    "date": "2026-12-04",
+    "time": "18:00",
+    "title": "Evening prayer",
+    "venue": "Multi-faith room, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgWBnBgCE37/",
+    "tags": [
+      "Faith"
+    ],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-744",
+    "date": "2026-12-05",
+    "time": "18:00",
+    "title": "Evening prayer",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgWBnBgCE37/",
+    "tags": [
+      "Faith"
+    ],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-744",
+    "date": "2026-12-06",
+    "time": "11:00",
+    "title": "Second Sunday in Advent · Mass",
+    "venue": "St George’s in the Meadows Church, NG2 1NX",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgWBnBgCE37/",
+    "tags": [
+      "Faith"
+    ],
+    "source": "announcement"
+  },
+  {
+    "organiser": "su-140",
+    "date": "2026-12-02",
+    "time": "18:30",
+    "title": "Men’s volleyball 2s vs Anglia Ruskin 1s (away)",
+    "venue": "",
+    "url": "https://www.instagram.com/uonvolleyball/p/DgXYmjOl3Qg/",
+    "tags": [
+      "Sport"
+    ],
+    "source": "announcement"
   }
 ]

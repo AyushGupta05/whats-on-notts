@@ -32,6 +32,7 @@ for oid, evidence in json.loads((PROJECT / 'sources/social.json').read_text()).i
 # Keep feed times immutable while multiple organiser notices enrich the same slot.
 imported_slots = {}
 original_times = {id(event): event['time'] for event in data['events']}
+previous_slots = {}
 for event in data['events']:
     imported_slots.setdefault((event['url'], event['date'], event['time']), []).append(event)
 for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
@@ -39,11 +40,29 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
     if 'listingUrl' in notice:
         key = (notice['listingUrl'], notice['date'])
         matches = imported_slots.get((*key, notice['listedTime']), [])
-        if not matches and not notice['listedTime'] and notice.get('time'):
+        corrects_time = notice.get('correctsListedTime') and notice.get('time') and notice['time'] != notice['listedTime']
+        if corrects_time and matches and (*key, notice['time']) in imported_slots:
+            # Enrich the confirmed performance and keep the other slot distinct.
+            matches = imported_slots[(*key, notice['time'])]
+        if not matches and (not notice['listedTime'] or corrects_time) and notice.get('time'):
             matches = imported_slots.get((*key, notice['time']), [])
-            for event in matches:
-                original_times[id(event)] = notice['listedTime']
+            if not corrects_time:
+                for event in matches:
+                    original_times[id(event)] = notice['listedTime']
         for event in matches:
+            if corrects_time:
+                # A live page for another performance takes precedence over this alias.
+                previous_slots.setdefault(id(event), set()).add((event['organiser'], event['url'], notice['listedTime']))
+                event['time'] = notice['time']
+                original_times[id(event)] = notice['time']
+            if notice['title'] != event['title']:
+                titles = event.setdefault('announcementTitles', [])
+                if notice['title'] not in titles:
+                    titles.append(notice['title'])
+            if notice.get('wasStandalone'):
+                previous_slots.setdefault(id(event), set()).add((notice['organiser'], notice['url'], notice['time']))
+            if event.get('venue') == 'External Venue' and notice.get('venue'):
+                event['venue'] = notice['venue']
             for field in ('time', 'venue', 'endDate', 'endTime'):
                 if notice.get(field) and not event.get(field):
                     event[field] = notice[field]
@@ -86,9 +105,13 @@ su_slots = {booking_slot(e): e for e in data['events'] if e['source'] == 'union'
 def merge_listing(primary, other):
     if primary is other:
         return
+    if id(other) in previous_slots:
+        previous_slots.setdefault(id(primary), set()).update(previous_slots[id(other)])
     hosts = set(primary.get('cohosts', [])) | set(other.get('cohosts', [])) | {other['organiser']}
     primary['cohosts'] = sorted(hosts - {primary['organiser']})
     primary['tags'] = sorted(set(primary['tags'] + other.get('tags', [])))
+    if other.get('announcementTitles'):
+        primary['announcementTitles'] = sorted(set(primary.get('announcementTitles', []) + other['announcementTitles']))
     for field in ('endDate', 'endTime', 'venue', 'announcementUrl'):
         if other.get(field) and not primary.get(field):
             primary[field] = other[field]
@@ -142,6 +165,7 @@ for o in groups.values():
 
 (ROOT / 'data.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
 items = []
+redirects = {}
 pages = ROOT / 'event'
 pages.mkdir(exist_ok=True)
 for e in data['events']:
@@ -150,10 +174,17 @@ for e in data['events']:
     key = '\n'.join((e['organiser'], e['url'], e['date'], original_times.get(id(e), e['time'])))
     slug = hashlib.sha256(key.encode()).hexdigest()[:20]
     path = 'event/' + slug + '.html'
+    for oid, url, start in previous_slots.get(id(e), ()):
+        previous = '\n'.join((oid, url, e['date'], start))
+        alias = hashlib.sha256(previous.encode()).hexdigest()[:20] + '.html'
+        redirects[alias] = slug + '.html'
     canonical = BASE + path
     title, date, time, venue = (escape(e[k]) for k in ('title','date','time','venue'))
-    if e.get('endTime'):
-        time += '–' + escape(e['endTime'])
+    schedule = f'{date} {time}'.strip()
+    if e.get('endDate') and e['endDate'] != e['date']:
+        schedule += ' – ' + escape(f"{e['endDate']} {e.get('endTime', '')}".strip())
+    elif e.get('endTime'):
+        schedule += '–' + escape(e['endTime'])
     organiser = escape(groups[e['organiser']]['name'])
     source = escape(e['url'], quote=True)
     action = 'Society website ↗' if e['source'] == 'announcement' and e['url'] == groups[e['organiser']]['url'] else 'Event details &amp; booking ↗'
@@ -162,9 +193,13 @@ for e in data['events']:
     if post != e['url'] and urlsplit(post).scheme in ('http', 'https'):
         announcement_link = f'<p><a href="{escape(post, quote=True)}">Organiser announcement ↗</a></p>'
     tags = ' · '.join(escape(t) for t in e['tags'])
-    description = f'{organiser} · {date} {time} · {venue}'
-    (ROOT / path).write_text(f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · What’s On Notts</title><meta name="description" content="{description}"><link rel="canonical" href="{canonical}"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../assets/profile.png?v=goose"></head><body><main class="detail"><a class="brand" href="../"><img src="../assets/profile.png?v=goose" alt="">What’s On Notts</a><p class="time">{date} {time}</p><h1>{title}</h1><p>{organiser}</p><p>{venue}</p><p class="meta">{tags}</p><a class="book" href="{source}">{action}</a>{announcement_link}</main></body></html>''')
+    description = f'{organiser} · {schedule} · {venue}'
+    (ROOT / path).write_text(f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · What’s On Notts</title><meta name="description" content="{description}"><link rel="canonical" href="{canonical}"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../assets/profile.png?v=goose"></head><body><main class="detail"><a class="brand" href="../"><img src="../assets/profile.png?v=goose" alt="">What’s On Notts</a><p class="time">{schedule}</p><h1>{title}</h1><p>{organiser}</p><p>{venue}</p><p class="meta">{tags}</p><a class="book" href="{source}">{action}</a>{announcement_link}</main></body></html>''')
     items.append((path, f'{date} · {title}'))
+for alias, destination in redirects.items():
+    alias_path = pages / alias
+    if not alias_path.exists():
+        alias_path.write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={destination}"><link rel="canonical" href="{BASE}event/{destination}"><title>Event details</title><a href="{destination}">View event details</a>')
 (ROOT / 'events.html').write_text('<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/profile.png?v=goose"><title>Event directory · What’s On Notts</title><main class="detail"><a href="./">← Campus events</a><h1>Event directory</h1><ul class="directory-list">'+''.join(f'<li><a href="{p}">{t}</a></li>' for p,t in items)+'</ul></main></html>')
 (ROOT / 'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{p}</loc></url>' for p in ['', 'events.html']+[p for p,_ in items])+'</urlset>')
 

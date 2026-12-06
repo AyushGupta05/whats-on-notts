@@ -89,6 +89,7 @@ function activity(e, org) {
   if (e.tags?.includes("Workshop")) return "Workshop";
   if (e.tags?.includes("Sport")) return "Sport";
   if (e.source === "newtheatre" || /\b(concert|showcase|recital)\b/i.test(e.title)) return "Performance";
+  if (e.tags?.includes("Social")) return "Social";
   const title = e.title.toLowerCase();
   if (/workshop|tutorial|practical|masterclass|class\b/.test(title))
     return "Workshop";
@@ -141,19 +142,23 @@ function orgCard(o) {
   item.append(logo(o), body);
   return item;
 }
+function endsOnOrAfter(e, day) {
+  const end = e.endDate || e.date;
+  return end > day || (end === day && (end === e.date || e.endTime !== "00:00"));
+}
 function dateMatch(e, today) {
   const when = get("when").value;
   if (when === "today")
-    return e.date <= today && (e.endDate || e.date) >= today;
+    return e.date <= today && endsOnOrAfter(e, today);
   if (when === "date" && get("date").value)
     return (
-      e.date <= get("date").value && (e.endDate || e.date) >= get("date").value
+      e.date <= get("date").value && endsOnOrAfter(e, get("date").value)
     );
   if (when === "week") return e.date < after(today, 7);
   if (when === "weekend") {
     const dow = asDate(today).getUTCDay(),
       sat = after(today, dow === 0 ? -1 : 6 - dow);
-    return e.date <= after(sat, 1) && (e.endDate || e.date) >= sat;
+    return e.date <= after(sat, 1) && endsOnOrAfter(e, sat);
   }
   return true;
 }
@@ -239,14 +244,14 @@ function render() {
           tags = e.tags || [];
         return (
           o &&
-          (e.endDate || e.date) >= today &&
+          endsOnOrAfter(e, today) &&
           dateMatch(e, today) &&
           (!kind || kind === o.group || e.cohosts?.some(id => groups.get(id)?.group === kind)) &&
           (!topic || o.category === topic || tags.includes(topic) || e.cohosts?.some(id => groups.get(id)?.category === topic)) &&
           (!get("org").value || o.id === get("org").value || e.cohosts?.includes(get("org").value)) &&
           (!get("activity").value ||
             get("activity").value === activity(e, o)) &&
-          [e.title, e.venue, o.name, o.category, ...(e.cohosts || []).map(id => groups.get(id)?.name), ...tags]
+          [e.title, ...(e.announcementTitles || []), e.venue, o.name, o.category, ...(e.cohosts || []).map(id => groups.get(id)?.name), ...tags]
             .join(" ")
             .toLowerCase()
             .includes(q)

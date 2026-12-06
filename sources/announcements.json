@@ -154,7 +154,10 @@
       "Performance",
       "Music"
     ],
-    "endTime": "20:00"
+    "endTime": "20:00",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11043-christmas-showcase-11th-december",
+    "listedTime": "18:00",
+    "wasStandalone": true
   },
   {
     "organiser": "su-146",
@@ -1810,16 +1813,17 @@
   },
   {
     "organiser": "su-191",
-    "title": "Islamic Society brothers’ football screening",
+    "title": "Arsenal vs Spurs · Brothers’ football screening",
     "date": "2026-12-06",
-    "time": "",
-    "venue": "",
+    "time": "16:30",
+    "venue": "D37, Portland Building",
     "url": "https://www.instagram.com/nottsisoc/p/DgVyiaiC76O/",
     "source": "announcement",
     "tags": [
       "Social",
       "Sport"
-    ]
+    ],
+    "announcementUrl": "https://www.instagram.com/nottsisoc/p/Dgkp9jyiRom/"
   },
   {
     "organiser": "su-319",
@@ -2487,7 +2491,7 @@
   },
   {
     "organiser": "su-341",
-    "title": "Campus Big Winter Bash · English Society afterparty",
+    "title": "Campus Big Winter Bash · Society afterparty",
     "date": "2026-12-07",
     "time": "21:00",
     "venue": "Manahatta, 11 Queen Street, Nottingham",
@@ -2498,7 +2502,10 @@
     ],
     "announcementUrl": "https://www.instagram.com/uonenglishsoc/p/DgaJuTaCJtJ/",
     "endTime": "02:00",
-    "endDate": "2026-12-08"
+    "endDate": "2026-12-08",
+    "cohosts": [
+      "su-561"
+    ]
   },
   {
     "organiser": "su-56",
@@ -2512,8 +2519,12 @@
       "Sport",
       "Fundraising"
     ],
-    "announcementUrl": "https://www.instagram.com/nottingham_marrow/p/DgYYiubIXVJ/",
-    "endTime": "16:00"
+    "announcementUrl": "https://www.instagram.com/uonfc/p/DgmvnoiAMVJ/",
+    "endTime": "16:00",
+    "cohosts": [
+      "su-90",
+      "su-91"
+    ]
   },
   {
     "organiser": "su-136",
@@ -2542,5 +2553,506 @@
       "Sport"
     ],
     "announcementUrl": "https://www.instagram.com/nottmmavericks/p/DgaiBK0sdDe/"
+  },
+  {
+    "organiser": "su-414",
+    "title": "Vets in the Community × SB Rugby charity pub quiz",
+    "date": "2026-12-07",
+    "time": "19:30",
+    "venue": "Red Lion",
+    "url": "https://www.instagram.com/vetsinthecommunity/p/DgcYd2Ooxjj/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Fundraising"
+    ],
+    "cohosts": [
+      "su-396"
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10770-pub-quiz",
+    "listedTime": "19:30"
+  },
+  {
+    "organiser": "su-120",
+    "title": "BUCS sailing team racing · Midlands qualifier",
+    "date": "2027-02-06",
+    "time": "",
+    "venue": "Notts County Sailing Club, Hoveringham, NG14 7JX",
+    "url": "https://www.bucs.org.uk/events-page/sailing-team-racing-qualifiers-2026-27.html",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Competition"
+    ],
+    "endDate": "2027-02-07",
+    "announcementUrl": "https://sailracingresults.co.uk/BUSA/2027/MidlandQualifier/"
+  },
+  {
+    "organiser": "su-44",
+    "title": "PML × MOVERS · End of term DJ night",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "endTime": "00:00",
+    "endDate": "2026-12-10",
+    "venue": "MOVERS, 15 Hockley, Nottingham",
+    "url": "https://www.instagram.com/cdlibrary/p/Dgc-i5LMLuh/",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11035-pml-x-movers",
+    "listedTime": "21:30",
+    "correctsListedTime": true,
+    "source": "announcement",
+    "tags": [
+      "Music",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-120",
+    "title": "Nottingham Snakebite team racing weekend",
+    "date": "2027-02-12",
+    "time": "18:00",
+    "venue": "Friday registration at the Water’s Edge, 18:00–20:00 · Saturday briefing at Notts County Sailing Club, 08:30",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScEwIb2op0EdCjiC7EJ2_XBhcXR30GA6NRdBMTlEBM_f9gY2A/viewform?usp=header",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Competition"
+    ],
+    "endDate": "2027-02-14",
+    "announcementUrl": "https://www.instagram.com/uonsailing/p/DgZgF1ytLeB/"
+  },
+  {
+    "organiser": "su-538",
+    "title": "AVS Congress · April VetSoc student places",
+    "date": "2027-02-05",
+    "time": "",
+    "venue": "Edinburgh",
+    "url": "https://www.instagram.com/nottsaprilvetsoc/p/DgigAZckSKv/",
+    "source": "announcement",
+    "tags": [
+      "Conference",
+      "Careers"
+    ],
+    "endDate": "2027-02-07",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11001-avs-congress-edinburgh-2027",
+    "listedTime": "17:00"
+  },
+  {
+    "organiser": "su-73",
+    "title": "National Badminton League · Nottingham vs Saxons",
+    "date": "2026-12-07",
+    "time": "18:30",
+    "venue": "Main sports hall, David Ross Sports Village · entry from 18:00",
+    "url": "https://www.eventbrite.co.uk/e/national-badminton-league-nottingham-vs-saxons-tickets-2003915165203",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "announcementUrl": "https://www.instagram.com/uon_badminton/p/DgdrSPwhNdQ/"
+  },
+  {
+    "organiser": "su-384",
+    "title": "SB Badminton Christmas session",
+    "date": "2026-12-07",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbbadminton/p/DghySIMMJqW/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-384",
+    "title": "SB Badminton · Last club session of term",
+    "date": "2026-12-11",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbbadminton/p/DghySIMMJqW/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-384",
+    "title": "SB Badminton · First club session of the new term",
+    "date": "2027-01-11",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbbadminton/p/DghySIMMJqW/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-147",
+    "title": "BandSoc acoustic jam",
+    "date": "2026-12-06",
+    "time": "15:00",
+    "venue": "Malone Atrium, Portland Building",
+    "url": "https://www.instagram.com/uonbandsoc/p/DgfhyonqKp2/",
+    "source": "announcement",
+    "tags": [
+      "Music",
+      "Social"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-202",
+    "title": "Christmas Bharatanatyam class · Santa Tell Me",
+    "date": "2026-12-07",
+    "time": "19:00",
+    "venue": "E44, Portland Building",
+    "url": "https://www.instagram.com/uon_bks/reel/DgiqirlNZ3z/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Workshop"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-253",
+    "title": "East African Society Powerleague football",
+    "date": "2026-12-08",
+    "time": "19:15",
+    "venue": "Powerleague Nottingham, Lenton",
+    "url": "https://www.instagram.com/uoneasoc/p/DggXBBwMYPG/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-90",
+    "title": "Women’s Football and Futsal Club alumni day",
+    "date": "2027-01-22",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonwfc/p/DgkOJfgK7Zx/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-256",
+    "title": "German Culture Society · Winter Wonderland social",
+    "date": "2026-12-07",
+    "time": "18:00",
+    "venue": "Nottingham Winter Wonderland",
+    "url": "https://www.instagram.com/uongermansoc/p/DgiA_TFAwn6/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-596",
+    "title": "Investero analyst programme · January intake",
+    "date": "2027-01-04",
+    "time": "",
+    "venue": "Online",
+    "url": "https://www.instagram.com/uonhedgefundsociety/p/Dgj9cx1CCoI/",
+    "source": "announcement",
+    "tags": [
+      "Careers"
+    ],
+    "cohosts": [
+      "su-173"
+    ],
+    "announcementUrl": "https://www.instagram.com/uontradingsociety/p/DgikNrADb_5/"
+  },
+  {
+    "organiser": "su-192",
+    "title": "Chill & Chai · Christmas card making for QMC",
+    "date": "2026-12-08",
+    "time": "19:00",
+    "venue": "C33, Exchange Building, Jubilee Campus",
+    "url": "https://www.instagram.com/nottshindusoc/p/DgnHBUVxLgV/",
+    "source": "announcement",
+    "tags": [
+      "Workshop",
+      "Volunteering"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-315",
+    "title": "Ice Society · Pints and pres",
+    "date": "2026-12-09",
+    "time": "21:00",
+    "venue": "Rose & Crown, NG7 2GW",
+    "url": "https://www.instagram.com/uon_ice/p/DgfIGBCi0-4/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-761",
+    "title": "Neurology case-based teaching",
+    "date": "2026-12-08",
+    "time": "18:30",
+    "venue": "Microsoft Teams",
+    "url": "https://www.instagram.com/internalmedsoc.uon/p/DgmRcq2IlME/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-460",
+    "title": "Year 1 anatomy crash course · Respiratory anatomy",
+    "date": "2026-12-09",
+    "time": "13:00",
+    "venue": "A4, Medical School",
+    "url": "https://www.instagram.com/imannotts/p/DgnMU5UBFjV/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "15:00"
+  },
+  {
+    "organiser": "su-460",
+    "title": "Year 2 teaching · Reproductive health",
+    "date": "2026-12-07",
+    "time": "17:30",
+    "venue": "B141, Medical School",
+    "url": "https://www.instagram.com/imannotts/p/DgnL2zVBzHc/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "19:30"
+  },
+  {
+    "organiser": "su-460",
+    "title": "Year 1 teaching · Abdominal pain and diarrhoea",
+    "date": "2026-12-10",
+    "time": "17:00",
+    "venue": "A4, Medical School",
+    "url": "https://www.instagram.com/imannotts/p/Dgewg8FDcyO/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-191",
+    "title": "Qur’anic Arabic class",
+    "date": "2026-12-08",
+    "time": "18:30",
+    "venue": "Portland prayer rooms",
+    "url": "https://www.instagram.com/nottsisoc/p/Dgk1F2YOMQ8/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-191",
+    "title": "Until We Meet Again · Final Seerah workshop",
+    "date": "2026-12-07",
+    "time": "18:15",
+    "venue": "Clive Granger A48",
+    "url": "https://www.instagram.com/nottsisoc/p/DgiWY0gAiUS/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ]
+  },
+  {
+    "organiser": "su-461",
+    "title": "Paediatric teaching · Musculoskeletal and orthopaedics",
+    "date": "2026-12-09",
+    "time": "18:00",
+    "venue": "Microsoft Teams",
+    "url": "https://www.instagram.com/nottsjuniors/p/Dgi1jj4xhZI/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-55",
+    "title": "Christmas Meet and Make",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonknitsoc/p/DgfG4_XoOF-/",
+    "source": "announcement",
+    "tags": [
+      "Social",
+      "Workshop"
+    ]
+  },
+  {
+    "organiser": "su-619",
+    "title": "LGBT+ Society festive quiz and party games",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venue": "C14, Monica Partridge Building",
+    "url": "https://www.instagram.com/uonlgbtsoc/p/DglFcm7IwOm/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-497",
+    "title": "Careers in Human Rights Law panel",
+    "date": "2026-12-10",
+    "time": "18:30",
+    "venue": "B63, Law and Social Sciences Building, University Park",
+    "url": "https://www.instagram.com/lwobuon/p/DglMGwdMzG8/",
+    "source": "announcement",
+    "tags": [
+      "Careers",
+      "Panel"
+    ]
+  },
+  {
+    "organiser": "su-582",
+    "title": "Lingo Magazine bake sale",
+    "date": "2026-12-08",
+    "time": "11:00",
+    "venue": "Main entrance, Portland Building",
+    "url": "https://www.instagram.com/lingomag_/p/DgmfaK-oTAA/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "endTime": "15:00"
+  },
+  {
+    "organiser": "su-754",
+    "title": "Non-Law to Law winter social",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "venue": "Rose & Crown, followed by Shapes",
+    "url": "https://www.instagram.com/nl2l_uon/p/Dghn4RuxQN-/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10991-winter-social",
+    "listedTime": "20:00"
+  },
+  {
+    "organiser": "su-35",
+    "title": "Nursing and Midwifery Christmas crafts and gift swap",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uon_nma/p/DgkUO3iMXO9/",
+    "source": "announcement",
+    "tags": [
+      "Social",
+      "Workshop"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun Christmas bar crawl",
+    "date": "2026-12-11",
+    "time": "19:30",
+    "venue": "Starts at The Three Wheatsheaves",
+    "url": "https://www.instagram.com/recrunuon/p/DgmyylhhRh8/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-164",
+    "title": "Rock Society · Piracy quiz",
+    "date": "2026-12-08",
+    "time": "21:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonrocksoc/p/Dgl1IKZqFIH/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-483",
+    "title": "SoupRunners winter clothing drive",
+    "date": "2026-12-07",
+    "time": "11:00",
+    "venue": "Foyer, Portland Building",
+    "url": "https://www.instagram.com/nottinghamsouprunners/p/Dglj1ENuYz0/",
+    "source": "announcement",
+    "tags": [
+      "Volunteering"
+    ],
+    "endTime": "14:00"
+  },
+  {
+    "organiser": "su-306",
+    "title": "St Collette’s fifth anniversary celebration",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "St Paul’s Church",
+    "url": "https://www.instagram.com/nottsstudentsforlife/p/Dgm0h4vlTat/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-312",
+    "title": "BladeSoc Christmas disco skate",
+    "date": "2026-12-06",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/bladesoc/p/DggQL1yAouP/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-655",
+    "title": "Women in Computer Science Christmas social",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "venue": "Nottingham city centre",
+    "url": "https://www.instagram.com/uonwcs/reel/DgiTFXbtlto/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-322",
+    "title": "Yoga Society movie night · Love Actually",
+    "date": "2026-12-11",
+    "time": "16:30",
+    "venue": "A40, Clive Granger Building",
+    "url": "https://www.instagram.com/uonyogasoc/p/DgfKKa3sI0o/",
+    "source": "announcement",
+    "tags": [
+      "Film",
+      "Social"
+    ],
+    "endTime": "19:00"
   }
 ]

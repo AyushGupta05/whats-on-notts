@@ -37,6 +37,11 @@ for event in data['events']:
     imported_slots.setdefault((event['url'], event['date'], event['time']), []).append(event)
 for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
     current = (notice.get('endDate') or notice['date']) >= today.isoformat()
+    aliases = set()
+    if 'previousTime' in notice:
+        aliases.add((notice['organiser'], notice['url'], notice.pop('previousTime'), notice.get('occurrenceId')))
+    if notice.get('wasStandalone'):
+        aliases.add((notice['organiser'], notice['url'], notice['time'], notice.get('occurrenceId')))
     if 'listingUrl' in notice:
         key = (notice['listingUrl'], notice['date'])
         matches = imported_slots.get((*key, notice['listedTime']), [])
@@ -52,16 +57,16 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
         for event in matches:
             if corrects_time:
                 # A live page for another performance takes precedence over this alias.
-                previous_slots.setdefault(id(event), set()).add((event['organiser'], event['url'], notice['listedTime']))
+                previous_slots.setdefault(id(event), set()).add((event['organiser'], event['url'], notice['listedTime'], event.get('occurrenceId')))
                 event['time'] = notice['time']
                 original_times[id(event)] = notice['time']
             if notice['title'] != event['title']:
                 titles = event.setdefault('announcementTitles', [])
                 if notice['title'] not in titles:
                     titles.append(notice['title'])
-            if notice.get('wasStandalone'):
-                previous_slots.setdefault(id(event), set()).add((notice['organiser'], notice['url'], notice['time']))
-            if event.get('venue') == 'External Venue' and notice.get('venue'):
+            if aliases:
+                previous_slots.setdefault(id(event), set()).update(aliases)
+            if event.get('venue') in ('External Venue', 'It is not a booking form - email reception to book') and notice.get('venue'):
                 event['venue'] = notice['venue']
             for field in ('time', 'venue', 'endDate', 'endTime'):
                 if notice.get(field) and not event.get(field):
@@ -75,6 +80,8 @@ for notice in json.loads((PROJECT / 'sources/announcements.json').read_text()):
         if current:
             continue
     if current and notice['organiser'] in groups:
+        if aliases:
+            previous_slots[id(notice)] = aliases
         data['events'].append(notice)
     elif notice['date'] < today.isoformat():
         for oid in [notice['organiser'], *notice.get('cohosts', [])]:
@@ -168,15 +175,20 @@ items = []
 redirects = {}
 pages = ROOT / 'event'
 pages.mkdir(exist_ok=True)
+
+def event_slug(organiser, url, day, time, occurrence=None):
+    parts = [organiser, url, day, time]
+    if occurrence:
+        parts.append(occurrence)
+    return hashlib.sha256('\n'.join(parts).encode()).hexdigest()[:20]
+
 for e in data['events']:
     if urlsplit(e['url']).scheme not in ('https', 'http'):
         continue
-    key = '\n'.join((e['organiser'], e['url'], e['date'], original_times.get(id(e), e['time'])))
-    slug = hashlib.sha256(key.encode()).hexdigest()[:20]
+    slug = event_slug(e['organiser'], e['url'], e['date'], original_times.get(id(e), e['time']), e.get('occurrenceId'))
     path = 'event/' + slug + '.html'
-    for oid, url, start in previous_slots.get(id(e), ()):
-        previous = '\n'.join((oid, url, e['date'], start))
-        alias = hashlib.sha256(previous.encode()).hexdigest()[:20] + '.html'
+    for oid, url, start, occurrence in previous_slots.get(id(e), ()):
+        alias = event_slug(oid, url, e['date'], start, occurrence) + '.html'
         redirects[alias] = slug + '.html'
     canonical = BASE + path
     title, date, time, venue = (escape(e[k]) for k in ('title','date','time','venue'))

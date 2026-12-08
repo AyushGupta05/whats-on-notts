@@ -1678,13 +1678,16 @@
     "organiser": "su-177",
     "title": "Public Speaking Society Christmas session",
     "date": "2026-12-08",
-    "time": "",
-    "venue": "",
+    "time": "19:00",
+    "venue": "C14, Pope Building",
     "url": "https://www.instagram.com/uon_public_speaking/p/DgV6yaMA1XF/",
     "source": "announcement",
     "tags": [
       "Social"
-    ]
+    ],
+    "announcementUrl": "https://www.instagram.com/uon_public_speaking/p/DgsEwVzMeju/",
+    "endTime": "21:00",
+    "previousTime": ""
   },
   {
     "organiser": "su-595",
@@ -3054,5 +3057,1046 @@
       "Social"
     ],
     "endTime": "19:00"
+  },
+  {
+    "organiser": "su-80",
+    "title": "TSG Christmas caving weekend",
+    "date": "2026-12-11",
+    "time": "17:00",
+    "venue": "TSG caving hut, Castleton",
+    "url": "https://www.instagram.com/uoncaving/p/DgdyA9FiBRf/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ],
+    "endDate": "2026-12-13",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10997-christmas-caving-weekend",
+    "listedTime": "17:00"
+  },
+  {
+    "organiser": "su-777",
+    "title": "Black Humanist Society Christmas market trip",
+    "date": "2026-12-11",
+    "time": "18:30",
+    "venue": "Nottingham Winter Wonderland",
+    "url": "https://www.instagram.com/uonblackhumanistsoc/p/DggK75SoSgs/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11036-nottingham-winter-wonderland-trip",
+    "listedTime": "18:30"
+  },
+  {
+    "organiser": "su-161",
+    "title": "Poetry inspiration walk",
+    "date": "2026-12-09",
+    "time": "13:00",
+    "venue": "SU listing: Portland Building at 13:00. Society meeting point: Lakeside Arts at 13:15.",
+    "url": "https://www.instagram.com/uonpoetrysociety/p/DgcPc1WAKOs/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11003-poetry-inspiration-walk",
+    "listedTime": "13:00"
+  },
+  {
+    "organiser": "su-578",
+    "title": "Habesha heritage dinner",
+    "date": "2026-12-09",
+    "time": "18:00",
+    "venue": "Balegeru Restaurant, 19 Mansfield Road, Nottingham NG1 3FB",
+    "url": "https://www.instagram.com/uonhabeshasociety/p/DgXf2MAIYhC/",
+    "source": "announcement",
+    "tags": [
+      "Food",
+      "Social"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-586",
+    "title": "North African Society debate night",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "venue": "A15, Pope Building, University Park",
+    "url": "https://www.instagram.com/uonnasoc/p/Dgr372AiJ_n/",
+    "source": "announcement",
+    "tags": [
+      "Discussion",
+      "Social"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-241",
+    "title": "UoN ACS vs Derby ACS · Basketball",
+    "date": "2026-12-12",
+    "time": "16:00",
+    "venue": "Jubilee Sports Centre",
+    "url": "https://www.instagram.com/uonacs/p/Dgp-b9mtJXH/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-744",
+    "title": "End-of-term student communion",
+    "date": "2026-12-09",
+    "time": "18:30",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgpDvQqCKbd/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-538",
+    "title": "Writing a clinical CV for graduate veterinary roles",
+    "date": "2026-12-16",
+    "time": "18:00",
+    "venue": "Microsoft Teams",
+    "url": "https://www.instagram.com/nottsaprilvetsoc/p/Dgrg53JNWSg/",
+    "source": "announcement",
+    "tags": [
+      "Careers",
+      "Workshop"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-599",
+    "title": "Black Feminist Society study session",
+    "date": "2026-12-09",
+    "time": "16:00",
+    "venue": "A24, Pope Building",
+    "url": "https://www.instagram.com/uonblackfemsoc/p/Dgp0XjxIV3_/",
+    "source": "announcement",
+    "tags": [
+      "Study"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-554",
+    "title": "AIESEC Christmas dinner",
+    "date": "2026-12-09",
+    "time": "20:00",
+    "venue": "Maki & Ramen, Nottingham NG1 2AS",
+    "url": "https://www.instagram.com/nottsdynamite/p/Dgp_abKsppa/",
+    "source": "announcement",
+    "tags": [
+      "Food",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-204",
+    "title": "Book quiz night",
+    "date": "2026-12-10",
+    "time": "",
+    "venue": "C17, Monica Partridge Building",
+    "url": "https://www.instagram.com/uonbookclub/p/DgpxqqyM3jU/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-152",
+    "title": "Creative Writing Society board game night",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venue": "B38a, Trent Building",
+    "url": "https://www.instagram.com/uoncreativewriting/p/DgnsVjMuTY_/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-370",
+    "title": "Dog Society Christmas crafts for Jerry Green Dog Rescue",
+    "date": "2026-12-08",
+    "time": "18:00",
+    "venue": "B46, Trent Building",
+    "url": "https://www.instagram.com/dogsocuon/p/DgpVVfBgIVx/",
+    "source": "announcement",
+    "tags": [
+      "Workshop",
+      "Fundraising"
+    ]
+  },
+  {
+    "organiser": "su-100",
+    "title": "Nottingham Mavericks E vs Leeds Gryphons",
+    "date": "2026-12-08",
+    "time": "22:30",
+    "venue": "Motorpoint Arena Nottingham",
+    "url": "https://www.instagram.com/nottmmavericks/p/DgsT-rVqhIf/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-191",
+    "title": "End-of-term halaqah · Tawakkul",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "venue": "Portland Building · E44 (sisters) and D37 (brothers)",
+    "url": "https://www.instagram.com/nottsisoc/p/DgsWN5dicjj/",
+    "source": "announcement",
+    "tags": [
+      "Faith",
+      "Discussion"
+    ]
+  },
+  {
+    "organiser": "su-721",
+    "title": "Christmas candy cane earring workshop",
+    "date": "2026-12-08",
+    "time": "17:00",
+    "venue": "A2, Law and Social Sciences Building",
+    "url": "https://www.instagram.com/uonjewelsoc/p/DgqQ_hgNj3h/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "18:30"
+  },
+  {
+    "organiser": "su-685",
+    "title": "MedThreads Christmas felt ornament workshop",
+    "date": "2026-12-10",
+    "time": "18:00",
+    "venue": "A5, Medical School",
+    "url": "https://www.instagram.com/uonmedthreads/p/DgqLbw_IqYi/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-705",
+    "title": "Christmas origami workshop",
+    "date": "2026-12-09",
+    "time": "17:00",
+    "venue": "A03, George Green Library",
+    "url": "https://www.instagram.com/uonorigami/p/DgntVd2IXvB/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-479",
+    "title": "Intro to Plastics · Plastic surgery teaching",
+    "date": "2026-12-08",
+    "time": "18:30",
+    "venue": "A02E, QMC Medical School, or Microsoft Teams",
+    "url": "https://www.instagram.com/uonplastics/p/Dgni1ArqR2Q/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-597",
+    "title": "Ketamine pharmacology and harm reduction talk",
+    "date": "2026-12-08",
+    "time": "17:00",
+    "venue": "C11, Monica Partridge Building",
+    "url": "https://www.instagram.com/uonpsychedelicsoc/p/DgqDG8VxcvL/",
+    "source": "announcement",
+    "tags": [
+      "Talk"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-197",
+    "title": "Radical Youth Christmas Cell",
+    "date": "2026-12-09",
+    "time": "18:30",
+    "venue": "C16, Pope Building, University Park",
+    "url": "https://www.instagram.com/rynotts/p/DgqCQ7KoZGp/",
+    "source": "announcement",
+    "tags": [
+      "Faith",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-744",
+    "title": "Thursday evening prayer",
+    "date": "2026-12-10",
+    "time": "17:00",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgpDvQqCKbd/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-744",
+    "title": "Friday morning prayer",
+    "date": "2026-12-11",
+    "time": "10:00",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgpDvQqCKbd/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-744",
+    "title": "Friday evening prayer",
+    "date": "2026-12-11",
+    "time": "18:00",
+    "venue": "Multi-faith room, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgpDvQqCKbd/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-744",
+    "title": "Saturday evening prayer",
+    "date": "2026-12-12",
+    "time": "18:00",
+    "venue": "Portland Building Chapel, A Floor",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgpDvQqCKbd/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-744",
+    "title": "Third Sunday of Advent · Mass",
+    "date": "2026-12-13",
+    "time": "11:00",
+    "venue": "St George’s in the Meadows Church, NG2 1NX",
+    "url": "https://www.instagram.com/uonanglicansociety/p/DgpDvQqCKbd/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ]
+  },
+  {
+    "organiser": "su-185",
+    "title": "Ahlulbayt Society end-of-year dinner · Sisters",
+    "date": "2026-12-09",
+    "time": "17:00",
+    "venue": "Farro’s Grillhouse, Nottingham NG1 3FR",
+    "url": "https://www.instagram.com/nottinghamabsoc/p/Dgla35AKJQZ/",
+    "source": "announcement",
+    "tags": [
+      "Food",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-185",
+    "title": "Ahlulbayt Society end-of-year dinner · Brothers",
+    "date": "2026-12-10",
+    "time": "18:30",
+    "venue": "Farro’s Grillhouse, Nottingham NG1 3FR",
+    "url": "https://www.instagram.com/nottinghamabsoc/p/Dgla35AKJQZ/",
+    "source": "announcement",
+    "tags": [
+      "Food",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-253",
+    "title": "East African Society Christmas Family Feud · Doors open",
+    "date": "2026-12-10",
+    "time": "17:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uoneasoc/p/DgiBz9CO3dE/",
+    "source": "announcement",
+    "tags": [
+      "Games",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-544",
+    "title": "Historical Fashion movie night · The Muppets Christmas Carol",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venue": "D06, Monica Partridge Building",
+    "url": "https://www.instagram.com/uonhisfashionsociety/p/DgnTKPEhFM-/",
+    "source": "announcement",
+    "tags": [
+      "Film",
+      "Social"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-428",
+    "title": "SB Players spring show auditions",
+    "date": "2026-12-08",
+    "time": "18:30",
+    "venue": "Charnwood Room (A32), Main Building, Sutton Bonington",
+    "url": "https://www.instagram.com/sbplayers/p/DghxR2wMgO9/",
+    "source": "announcement",
+    "tags": [
+      "Theatre"
+    ]
+  },
+  {
+    "organiser": "su-87",
+    "title": "Equestrian BUCS third team home competition",
+    "date": "2026-12-11",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uonequestrian/p/DgnyJsWIkVt/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-380",
+    "title": "K-Pop Society dance class with Shienny",
+    "date": "2026-12-10",
+    "time": "17:00",
+    "venue": "Portland Dance Studio",
+    "url": "https://www.instagram.com/uonkpop/p/Dgn8xBtqMVX/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Workshop"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun Christmas run",
+    "date": "2026-12-10",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/recrunuon/p/Dgnyxp0BX32/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-319",
+    "title": "RecRun at Wollaton Hall parkrun",
+    "date": "2026-12-12",
+    "time": "09:00",
+    "venue": "Wollaton Hall car park · first-timer briefing at 08:45",
+    "url": "https://www.instagram.com/recrunuon/p/Dgnyxp0BX32/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-118",
+    "title": "Men’s BUCS Super Rugby · Exeter vs Nottingham",
+    "date": "2026-12-09",
+    "time": "15:00",
+    "venue": "Exeter Rubber Crumb",
+    "url": "https://www.instagram.com/unruc/p/Dgsa5agjaNY/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-119",
+    "title": "Women’s rugby · Nottingham 1XV at Loughborough 2XV",
+    "date": "2026-12-09",
+    "time": "13:00",
+    "venue": "Towers Rugby Pitch, Loughborough University LE11 3TU",
+    "url": "https://www.instagram.com/uonwrfc/p/DgsA5M0CLwc/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-119",
+    "title": "Women’s rugby · Nottingham 2XV at Trent 1XV",
+    "date": "2026-12-09",
+    "time": "14:00",
+    "venue": "Clifton Sports Hub, Nottingham Trent University NG11 8NS",
+    "url": "https://www.instagram.com/uonwrfc/p/DgsATukI2Fk/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-413",
+    "title": "Shelter Medicine student neuter clinic",
+    "date": "2026-12-17",
+    "time": "",
+    "venue": "RSPCA Bolton",
+    "url": "https://www.instagram.com/shelter_medicine_project/p/Dgsku5WiBW5/",
+    "source": "announcement",
+    "tags": [
+      "Volunteering"
+    ]
+  },
+  {
+    "organiser": "su-283",
+    "title": "Sri Lankan Society bowling night",
+    "date": "2026-12-10",
+    "time": "20:00",
+    "venue": "Disco Bowl Nottingham, NG1 1JZ",
+    "url": "https://www.instagram.com/nottsslsoc/p/DgpsGjUg8iq/",
+    "source": "announcement",
+    "tags": [
+      "Social"
+    ]
+  },
+  {
+    "organiser": "su-140",
+    "title": "Women’s volleyball · Nottingham 3 vs De Montfort 1",
+    "date": "2026-12-09",
+    "time": "13:00",
+    "venue": "Jubilee Sports Centre",
+    "url": "https://www.instagram.com/uonvolleyball/p/Dgp0BElFwF9/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-140",
+    "title": "Women’s volleyball · Nottingham 4 at Northampton 1",
+    "date": "2026-12-09",
+    "time": "17:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uonvolleyball/p/Dgp0BElFwF9/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-140",
+    "title": "Men’s volleyball · Nottingham 3 at De Montfort 1",
+    "date": "2026-12-09",
+    "time": "18:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonvolleyball/p/Dgp0BElFwF9/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-140",
+    "title": "Men’s volleyball · Nottingham 2 at Trent 1",
+    "date": "2026-12-09",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonvolleyball/p/Dgp0BElFwF9/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-136",
+    "title": "Trampoline Club Christmas training",
+    "date": "2026-12-08",
+    "time": "20:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uontrampoline/p/Dga5jK_g1Od/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "22:30"
+  },
+  {
+    "organiser": "su-309",
+    "title": "Model UN Christmas crisis session",
+    "date": "2026-12-08",
+    "time": "18:30",
+    "venue": "B63, Law and Social Sciences, north entrance · Q&A from 18:00",
+    "url": "https://www.instagram.com/nottsmun/p/Dge-_gwuZFd/",
+    "source": "announcement",
+    "tags": [
+      "Discussion",
+      "Social"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-113",
+    "title": "Netball · Nottingham 5 at NTU 2",
+    "date": "2026-12-08",
+    "time": "20:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonnetballclub/p/DgsRkQdoLcs/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-118",
+    "title": "Men’s rugby · Nottingham 2 vs Newcastle 2",
+    "date": "2026-12-09",
+    "time": "13:00",
+    "venue": "",
+    "url": "https://www.instagram.com/unruc/p/DgqH_LmqQT4/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-118",
+    "title": "Nottingham Archers vs Ilkeston",
+    "date": "2026-12-12",
+    "time": "14:15",
+    "venue": "",
+    "url": "https://www.instagram.com/unruc/p/DgqH_LmqQT4/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-128",
+    "title": "Surf Club trip to Peniche",
+    "date": "2027-04-10",
+    "time": "",
+    "venue": "Peniche, Portugal",
+    "url": "https://www.instagram.com/uonsurf/p/DgpfwFegvpv/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Trip"
+    ],
+    "endDate": "2027-04-17"
+  },
+  {
+    "organiser": "su-166",
+    "title": "Nottingjam 2027 · Back 2 School swing dance weekend",
+    "date": "2027-02-19",
+    "time": "",
+    "venue": "Nottingham",
+    "url": "https://www.instagram.com/uonswingsoc/p/DezD1KZN7Gc/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Workshop"
+    ],
+    "announcementUrl": "https://www.instagram.com/uonswingsoc/p/DgnaGWkDYHh/",
+    "endDate": "2027-02-21"
+  },
+  {
+    "organiser": "su-448",
+    "title": "Medics Cheer training",
+    "date": "2026-12-10",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsmedicscheer/p/DgZ0xf8RisL/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-293",
+    "title": "Conservation Society session with the Woodland Trust",
+    "date": "2026-12-09",
+    "time": "13:15",
+    "venue": "Lakeside Arts",
+    "url": "https://www.instagram.com/uonconsoc/p/DgaJj82jjIQ/",
+    "source": "announcement",
+    "tags": [
+      "Workshop"
+    ]
+  },
+  {
+    "organiser": "su-293",
+    "title": "Community rock garden · End-of-term gardening session",
+    "date": "2026-12-12",
+    "time": "11:00",
+    "venue": "ConSoc garden",
+    "url": "https://www.instagram.com/uonconsoc/p/DgaJj82jjIQ/",
+    "source": "announcement",
+    "tags": [
+      "Volunteering"
+    ],
+    "endTime": "13:00"
+  },
+  {
+    "organiser": "su-389",
+    "title": "SB women’s football training",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbees_uon/p/DgYYTt4uO2N/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-389",
+    "title": "SB football · Students vs gym staff",
+    "date": "2026-12-12",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/sbees_uon/p/DgYYTt4uO2N/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-107",
+    "title": "Nottingham women’s lacrosse first team · Away fixture",
+    "date": "2026-12-09",
+    "time": "15:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uonladieslax/p/DgaGtpYiNzH/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-107",
+    "title": "Nottingham women’s lacrosse second team · Away fixture",
+    "date": "2026-12-09",
+    "time": "14:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonladieslax/p/DgaGtpYiNzH/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-132",
+    "title": "Taekwondo core training",
+    "date": "2026-12-08",
+    "time": "18:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontaekwondo/p/DgaojjANmI-/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-132",
+    "title": "Taekwondo performance training",
+    "date": "2026-12-09",
+    "time": "18:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uontaekwondo/p/DgaojjANmI-/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-132",
+    "title": "Taekwondo core training",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontaekwondo/p/DgaojjANmI-/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-132",
+    "title": "Taekwondo core training",
+    "date": "2026-12-12",
+    "time": "11:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontaekwondo/p/DgaojjANmI-/",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ],
+    "endTime": "14:00"
+  },
+  {
+    "organiser": "su-182",
+    "title": "The Court of Chivalry · Talk with Professor Mark Watson-Gandy",
+    "date": "2026-12-08",
+    "time": "18:00",
+    "venue": "Online",
+    "url": "https://www.instagram.com/uonbarsoc/p/DgiNq_Iqhf0/",
+    "source": "announcement",
+    "tags": [
+      "Talk",
+      "Careers"
+    ]
+  },
+  {
+    "organiser": "su-43",
+    "title": "NSTV Live Lounge · Last Orders and Louie",
+    "date": "2026-12-10",
+    "time": "18:30",
+    "venue": "NSTV Studio, Portland Building",
+    "url": "https://www.instagram.com/nstvofficial/p/DgpxzOONN3x/",
+    "source": "announcement",
+    "tags": [
+      "Music"
+    ],
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/10881-nstv-live-lounge-x-last-orders",
+    "listedTime": "18:30"
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 1 vs Army",
+    "date": "2026-12-09",
+    "time": "15:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W1",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 2 vs Leeds Beckett 2",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W2",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 3 at Loughborough 4",
+    "date": "2026-12-09",
+    "time": "11:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W3",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 4 at NTU 2",
+    "date": "2026-12-09",
+    "time": "11:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W4",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 5 vs Cambridge 2",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W5",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 6 at Derby 1",
+    "date": "2026-12-09",
+    "time": "12:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W6",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Women’s tennis · Nottingham 7 vs Army",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "W7",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 1 vs Army",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M1",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 2 vs Army",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M2",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 3 at Loughborough 4",
+    "date": "2026-12-09",
+    "time": "11:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M3",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 4 at Loughborough 3",
+    "date": "2026-12-09",
+    "time": "09:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M4",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 5 at Warwick 2",
+    "date": "2026-12-09",
+    "time": "10:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M5",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 6 at Warwick 1",
+    "date": "2026-12-09",
+    "time": "12:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M6",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 7 at Cambridge 2",
+    "date": "2026-12-09",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M7",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 8 at East Anglia 2",
+    "date": "2026-12-09",
+    "time": "11:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M8",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 9 at Lincoln F4 1",
+    "date": "2026-12-09",
+    "time": "11:15",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M9",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-134",
+    "title": "Men’s tennis · Nottingham 10 vs NTU F4 1",
+    "date": "2026-12-09",
+    "time": "11:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uontennis/p/Dgpm5ZkDb8o/",
+    "occurrenceId": "M10",
+    "source": "announcement",
+    "tags": [
+      "Sport"
+    ]
   }
 ]

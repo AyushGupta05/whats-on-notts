@@ -4098,5 +4098,187 @@
     "tags": [
       "Sport"
     ]
+  },
+  {
+    "organiser": "su-204",
+    "title": "Book Club · I Who Have Never Known Men",
+    "date": "2027-01-28",
+    "time": "19:00",
+    "venue": "C17, Monica Partridge Building",
+    "url": "https://www.instagram.com/uonbookclub/p/DgzuukutdJB/",
+    "source": "announcement",
+    "tags": [
+      "Books",
+      "Discussion"
+    ]
+  },
+  {
+    "organiser": "su-160",
+    "title": "Showchella · Information session for dancers",
+    "date": "2027-01-26",
+    "time": "19:00",
+    "venue": "B62, Law and Social Sciences Building",
+    "url": "https://www.instagram.com/nudance_/p/Dg0Oa14CDcP/",
+    "source": "announcement",
+    "tags": [
+      "Dance"
+    ],
+    "endTime": "20:30",
+    "listingUrl": "https://su.nottingham.ac.uk/events/id/11052-nudance-annual-show-faq",
+    "listedTime": "19:00"
+  },
+  {
+    "organiser": "su-160",
+    "title": "Showchella · First performance",
+    "date": "2027-05-01",
+    "time": "",
+    "venue": "Nottingham High School, NG7 4ED",
+    "url": "https://www.instagram.com/nudance_/p/Dg0Oa14CDcP/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Performance"
+    ]
+  },
+  {
+    "organiser": "su-160",
+    "title": "Showchella · Second performance",
+    "date": "2027-05-02",
+    "time": "",
+    "venue": "Nottingham High School, NG7 4ED",
+    "url": "https://www.instagram.com/nudance_/p/Dg0Oa14CDcP/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Performance"
+    ]
+  },
+  {
+    "organiser": "su-73",
+    "title": "National Badminton League · Loughborough vs Nottingham",
+    "date": "2027-01-12",
+    "time": "19:00",
+    "venue": "Netball and Badminton Centre, Loughborough University",
+    "url": "https://www.lboro.ac.uk/sport/sports/badminton/performance/national-badminton-league/",
+    "source": "announcement",
+    "tags": [
+      "Badminton",
+      "Sport"
+    ],
+    "announcementUrl": "https://www.instagram.com/uon_badminton/p/Dgs3UZZhRXs/"
+  },
+  {
+    "organiser": "su-103",
+    "title": "Traditional karate · First session of the new year",
+    "date": "2027-01-14",
+    "time": "20:00",
+    "venue": "Dojo, David Ross Sports Village",
+    "url": "https://www.instagram.com/uonkarateclub/p/DgxgiOsCCXJ/",
+    "source": "announcement",
+    "tags": [
+      "Karate",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-73",
+    "title": "National Badminton League · Bristol Bullets vs Nottingham",
+    "date": "2027-02-18",
+    "time": "18:30",
+    "venue": "Chellaram Sports Complex, Clifton College, Bristol",
+    "url": "https://avonba.org/bristol-bullets/",
+    "source": "announcement",
+    "tags": [
+      "Badminton",
+      "Sport"
+    ]
+  },
+  {
+    "organiser": "su-333",
+    "title": "ChemSoc Amsterdam trip",
+    "date": "2027-03-22",
+    "time": "08:30",
+    "venue": "Meet at London Luton Airport for Amsterdam",
+    "url": "https://unilifeuk.com/my-trip/?code=uoncheams27",
+    "source": "announcement",
+    "tags": [
+      "Trip",
+      "Chemistry"
+    ],
+    "endDate": "2027-03-25",
+    "announcementUrl": "https://www.instagram.com/chemsocuon/p/DfP81XliLm3/"
+  },
+  {
+    "organiser": "su-583",
+    "title": "AP OSCE practice · Joint examinations",
+    "date": "2026-12-17",
+    "time": "18:00",
+    "venue": "",
+    "url": "https://www.instagram.com/nottsclinicalskills/p/Dfx_WHkgK1m/",
+    "source": "announcement",
+    "tags": [
+      "Teaching",
+      "Clinical skills"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-40",
+    "title": "Karnival charity trek · Departure for Machu Picchu",
+    "date": "2027-08-25",
+    "time": "",
+    "venue": "London departure for Cusco, Peru",
+    "url": "https://www.chooseachallenge.com/machu-picchu-university",
+    "source": "announcement",
+    "tags": [
+      "Trip",
+      "Charity"
+    ],
+    "announcementUrl": "https://www.instagram.com/nottinghamkarnival/p/DfZknqSDktY/"
+  },
+  {
+    "organiser": "su-40",
+    "title": "Karnival charity trek · Departure for Everest Base Camp",
+    "date": "2027-08-30",
+    "time": "",
+    "venue": "London departure for Kathmandu, Nepal",
+    "url": "https://www.chooseachallenge.com/everest-university",
+    "source": "announcement",
+    "tags": [
+      "Trip",
+      "Charity"
+    ],
+    "announcementUrl": "https://www.instagram.com/nottinghamkarnival/p/DfZknqSDktY/"
+  },
+  {
+    "organiser": "su-398",
+    "title": "Sutton Bonington Snowsports · December ski trip",
+    "date": "2026-12-12",
+    "time": "",
+    "venue": "",
+    "url": "https://www.instagram.com/suttonboningtonsnowsports/p/Dd_JSxfOVCe/",
+    "source": "announcement",
+    "tags": [
+      "Skiing",
+      "Trip"
+    ],
+    "endDate": "2026-12-19"
+  },
+  {
+    "organiser": "su-609",
+    "title": "Charity pub quiz for The Vavengers",
+    "date": "2026-12-17",
+    "time": "20:00",
+    "venue": "The Whistle & Flute, 96 Derby Road, Nottingham NG1 5FB",
+    "url": "https://www.instagram.com/uonsass/p/Dg0lG16Irjk/",
+    "source": "announcement",
+    "tags": [
+      "Quiz",
+      "Charity"
+    ],
+    "cohosts": [
+      "su-475"
+    ]
   }
 ]

@@ -4594,5 +4594,1536 @@
       "Conference",
       "Debate"
     ]
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-01-18",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270118/20270118",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-01-18",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270118/20270118",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-01-19",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270119/20270119",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-01-19",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270119/20270119",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Birmingham Women’s 2 vs Nottingham Women’s 3",
+    "date": "2027-01-20",
+    "time": "",
+    "venue": "",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270120/20270120",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ]
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-01-22",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270122/20270122",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-01-25",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270125/20270125",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-01-25",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270125/20270125",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-01-26",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270126/20270126",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-01-26",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270126/20270126",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Nottingham Women’s 1 vs St Andrews Women’s 1",
+    "date": "2027-01-27",
+    "time": "",
+    "venue": "",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270127/20270127",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ],
+    "occurrenceId": "W1"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Nottingham Women’s 3 vs Aston Women’s 1",
+    "date": "2027-01-27",
+    "time": "",
+    "venue": "",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270127/20270127",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ],
+    "occurrenceId": "W3"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · East Anglia Women’s 1 vs Nottingham Women’s 2",
+    "date": "2027-01-27",
+    "time": "15:20",
+    "venue": "University of East Anglia",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270127/20270127",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ],
+    "endTime": "17:20"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-01-29",
+    "time": "18:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270129/20270129",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-01-29",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270129/20270129",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-01",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270201/20270201",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-01",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270201/20270201",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Return Party",
+    "date": "2027-02-01",
+    "time": "23:00",
+    "venue": "Unit 13, Burton St, Nottingham NG1 4BT",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270201/20270201",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-02-02",
+    "endTime": "03:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-02-02",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270202/20270202",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-02-02",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270202/20270202",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Nottingham Women’s 2 vs Loughborough Women’s 3",
+    "date": "2027-02-03",
+    "time": "",
+    "venue": "",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270203/20270203",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ]
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Stats and shout-outs",
+    "date": "2027-02-03",
+    "time": "23:00",
+    "venue": "Calluna, 11 Forman St, Nottingham NG1 4AA",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270203/20270203",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-02-04",
+    "endTime": "00:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-02-05",
+    "time": "17:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270205/20270205",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-02-05",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270205/20270205",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-08",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270208/20270208",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-08",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270208/20270208",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-02-09",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270209/20270209",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-02-09",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270209/20270209",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-02-12",
+    "time": "17:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270212/20270212",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-02-12",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270212/20270212",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-15",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270215/20270215",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-15",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270215/20270215",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Girls Only Club Night",
+    "date": "2027-02-15",
+    "time": "23:00",
+    "venue": "Unit 13, Burton St, Nottingham NG1 4BT",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270215/20270215",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-02-16",
+    "endTime": "03:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-02-16",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270216/20270216",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-02-16",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270216/20270216",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Nottingham Trent Women’s 2 vs Nottingham Women’s 2",
+    "date": "2027-02-17",
+    "time": "",
+    "venue": "",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270217/20270217",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ]
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-02-19",
+    "time": "17:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270219/20270219",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Mini Golf",
+    "date": "2027-02-19",
+    "time": "19:00",
+    "venue": "The Lost City Adventure Golf, The Cornerhouse, Burton St, Nottingham NG1 4DB",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270219/20270219",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-02-19",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270219/20270219",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-22",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270222/20270222",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-02-22",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270222/20270222",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-02-23",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270223/20270223",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-02-23",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270223/20270223",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-02-26",
+    "time": "17:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270226/20270226",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-02-26",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270226/20270226",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-01",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270301/20270301",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-01",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270301/20270301",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-03-02",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270302/20270302",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-03-02",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270302/20270302",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Nottingham Women’s 2 vs Coventry Women’s 1",
+    "date": "2027-03-03",
+    "time": "",
+    "venue": "",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270303/20270303",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Fixture"
+    ]
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Stats and shout-outs",
+    "date": "2027-03-03",
+    "time": "23:00",
+    "venue": "Calluna, 11 Forman St, Nottingham NG1 4AA",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270303/20270303",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-03-04",
+    "endTime": "00:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-03-05",
+    "time": "17:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270305/20270305",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-03-05",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270305/20270305",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-08",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270308/20270308",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-08",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270308/20270308",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-03-09",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270309/20270309",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-03-09",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270309/20270309",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-03-12",
+    "time": "17:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270312/20270312",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00",
+    "occurrenceId": "just-play"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s Day · 3x3 basketball",
+    "date": "2027-03-12",
+    "time": "17:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270312/20270312",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "20:00",
+    "occurrenceId": "3x3"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-03-12",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270312/20270312",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-15",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270315/20270315",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-15",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270315/20270315",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-03-16",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270316/20270316",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-03-16",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270316/20270316",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-03-19",
+    "time": "17:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270319/20270319",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-03-19",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270319/20270319",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · End of Season Party",
+    "date": "2027-03-21",
+    "time": "23:00",
+    "venue": "Unit 13, Burton St, Nottingham NG1 4BT",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270321/20270321",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-03-22",
+    "endTime": "03:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-22",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270322/20270322",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-22",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270322/20270322",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-03-23",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270323/20270323",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-03-23",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270323/20270323",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-03-26",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270326/20270326",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-29",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270329/20270329",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-03-29",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270329/20270329",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-03-30",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270330/20270330",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-03-30",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270330/20270330",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Mallorca Trip",
+    "date": "2027-03-31",
+    "time": "",
+    "venue": "Mallorca, Balearic Islands, Spain",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270331/20270331",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Trip"
+    ],
+    "endDate": "2027-04-03"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-04-02",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270402/20270402",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-05",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270405/20270405",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-05",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270405/20270405",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-04-06",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270406/20270406",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-04-06",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270406/20270406",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Stats and shout-outs",
+    "date": "2027-04-07",
+    "time": "23:00",
+    "venue": "Calluna, 11 Forman St, Nottingham NG1 4AA",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270407/20270407",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-04-08",
+    "endTime": "00:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-04-09",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270409/20270409",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-12",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270412/20270412",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-12",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270412/20270412",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-04-13",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270413/20270413",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-04-13",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270413/20270413",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-04-16",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270416/20270416",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-19",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270419/20270419",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-19",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270419/20270419",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-04-20",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270420/20270420",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-04-20",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270420/20270420",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-04-23",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270423/20270423",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-26",
+    "time": "09:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270426/20270426",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "10:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · First team training",
+    "date": "2027-04-26",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270426/20270426",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:30"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Second team training",
+    "date": "2027-04-27",
+    "time": "20:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270427/20270427",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "21:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Third team training",
+    "date": "2027-04-27",
+    "time": "21:00",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270427/20270427",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Training"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-04-30",
+    "time": "17:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270430/20270430",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Basketball · Mixed session",
+    "date": "2027-04-30",
+    "time": "20:30",
+    "venue": "David Ross Sports Village, University Park",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270430/20270430",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "22:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Awards Night",
+    "date": "2027-05-03",
+    "time": "18:00",
+    "venue": "Calluna, 11 Forman St, Nottingham NG1 4AA",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270503/20270503",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endTime": "20:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · After Party",
+    "date": "2027-05-03",
+    "time": "23:00",
+    "venue": "Unit 13, Burton St, Nottingham NG1 4BT",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270503/20270503",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-05-04",
+    "endTime": "03:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Stats and shout-outs",
+    "date": "2027-05-05",
+    "time": "23:00",
+    "venue": "Calluna, 11 Forman St, Nottingham NG1 4AA",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270505/20270505",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-05-06",
+    "endTime": "00:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Just Play · Women’s basketball",
+    "date": "2027-05-14",
+    "time": "17:00",
+    "venue": "Jubilee Sports Centre, Jubilee Campus",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270514/20270514",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "endTime": "18:00"
+  },
+  {
+    "organiser": "su-74",
+    "title": "Women’s basketball · Stats and shout-outs",
+    "date": "2027-06-02",
+    "time": "23:00",
+    "venue": "Calluna, 11 Forman St, Nottingham NG1 4AA",
+    "url": "https://calendar.google.com/calendar/embed?src=uonwbsocial%40gmail.com&ctz=Europe%2FLondon&mode=AGENDA&dates=20270602/20270602",
+    "source": "announcement",
+    "tags": [
+      "Basketball",
+      "Social"
+    ],
+    "endDate": "2027-06-03",
+    "endTime": "00:00"
+  },
+  {
+    "organiser": "su-509",
+    "title": "Kuwait Society · Padel tournament",
+    "date": "2026-12-25",
+    "time": "",
+    "venue": "Ocean Padel, Salmiya, Kuwait",
+    "url": "https://www.instagram.com/kwtinnotts/p/DhI5jWBC5rM/",
+    "source": "announcement",
+    "tags": [
+      "Sport",
+      "Padel"
+    ]
+  },
+  {
+    "organiser": "su-465",
+    "title": "Year 5 mock OSCE · Actors and examiners",
+    "date": "2027-01-16",
+    "time": "13:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonmedsocteaching/p/DhH9UE9OMTN/",
+    "source": "announcement",
+    "tags": [
+      "Medicine",
+      "Volunteering"
+    ],
+    "endTime": "17:00"
+  },
+  {
+    "organiser": "su-465",
+    "title": "Year 5 mock OSCE · Actors and examiners",
+    "date": "2027-01-23",
+    "time": "13:00",
+    "venue": "",
+    "url": "https://www.instagram.com/uonmedsocteaching/p/DhH9UE9OMTN/",
+    "source": "announcement",
+    "tags": [
+      "Medicine",
+      "Volunteering"
+    ],
+    "endTime": "17:00"
+  },
+  {
+    "organiser": "su-318",
+    "title": "Beginner heels · First class of the spring semester",
+    "date": "2027-01-29",
+    "time": "16:30",
+    "venue": "",
+    "url": "https://www.instagram.com/uon_pole_society/p/DhIVzXcjfD0/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Class"
+    ]
   }
 ]

@@ -2624,12 +2624,12 @@
     "announcementUrl": "https://www.instagram.com/uonsailing/p/DgZgF1ytLeB/"
   },
   {
-    "organiser": "su-538",
-    "title": "AVS Congress · April VetSoc student places",
+    "organiser": "su-409",
+    "title": "AVS Congress Edinburgh 2027",
     "date": "2027-02-05",
-    "time": "",
-    "venue": "Edinburgh",
-    "url": "https://www.instagram.com/nottsaprilvetsoc/p/DgigAZckSKv/",
+    "time": "17:00",
+    "venue": "The Royal (Dick) School of Veterinary Studies, University of Edinburgh",
+    "url": "https://www.instagram.com/notts_septvetsoc/p/Dhap-1ziEM_/",
     "source": "announcement",
     "tags": [
       "Conference",
@@ -2637,7 +2637,10 @@
     ],
     "endDate": "2027-02-07",
     "listingUrl": "https://su.nottingham.ac.uk/events/id/11001-avs-congress-edinburgh-2027",
-    "listedTime": "17:00"
+    "listedTime": "17:00",
+    "cohosts": [
+      "su-538"
+    ]
   },
   {
     "organiser": "su-73",
@@ -3701,18 +3704,80 @@
   },
   {
     "organiser": "su-166",
-    "title": "Nottingjam 2027 · Back 2 School swing dance weekend",
+    "title": "Nottingjam 2027 · Opening social with PJ Big Band",
     "date": "2027-02-19",
-    "time": "",
-    "venue": "Nottingham",
+    "time": "19:00",
+    "venue": "University of Nottingham campus · See info pack for room",
     "url": "https://www.instagram.com/uonswingsoc/p/DezD1KZN7Gc/",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Social"
+    ],
+    "announcementUrl": "https://uonswingsoc.wixsite.com/nottingjam-2027",
+    "endTime": "22:00",
+    "previousTime": ""
+  },
+  {
+    "organiser": "su-166",
+    "title": "Nottingjam 2027 · Swing dance classes",
+    "date": "2027-02-20",
+    "time": "10:00",
+    "venue": "University of Nottingham campus · See info pack for room",
+    "url": "https://uonswingsoc.wixsite.com/nottingjam-2027",
     "source": "announcement",
     "tags": [
       "Dance",
       "Workshop"
     ],
-    "announcementUrl": "https://www.instagram.com/uonswingsoc/p/DgnaGWkDYHh/",
+    "announcementUrl": "https://www.instagram.com/uonswingsoc/p/DhaJdQLSafR/",
+    "endTime": "16:00"
+  },
+  {
+    "organiser": "su-166",
+    "title": "Nottingjam 2027 · Back to School Disco with Moonlighters",
+    "date": "2027-02-20",
+    "time": "19:30",
+    "venue": "University of Nottingham campus · See info pack for room",
+    "url": "https://uonswingsoc.wixsite.com/nottingjam-2027",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Social"
+    ],
+    "announcementUrl": "https://www.instagram.com/uonswingsoc/p/DhaJdQLSafR/",
+    "endTime": "02:00",
     "endDate": "2027-02-21"
+  },
+  {
+    "organiser": "su-166",
+    "title": "Nottingjam 2027 · Sunday swing workshops",
+    "date": "2027-02-21",
+    "time": "10:00",
+    "venue": "University of Nottingham campus · See info pack for room",
+    "url": "https://uonswingsoc.wixsite.com/nottingjam-2027",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Workshop"
+    ],
+    "announcementUrl": "https://www.instagram.com/uonswingsoc/p/DhaJdQLSafR/",
+    "endTime": "13:30"
+  },
+  {
+    "organiser": "su-166",
+    "title": "Nottingjam 2027 · Tea dance",
+    "date": "2027-02-21",
+    "time": "15:00",
+    "venue": "University of Nottingham campus · See info pack for room",
+    "url": "https://uonswingsoc.wixsite.com/nottingjam-2027",
+    "source": "announcement",
+    "tags": [
+      "Dance",
+      "Social"
+    ],
+    "announcementUrl": "https://www.instagram.com/uonswingsoc/p/DhaJdQLSafR/",
+    "endTime": "17:30"
   },
   {
     "organiser": "su-448",

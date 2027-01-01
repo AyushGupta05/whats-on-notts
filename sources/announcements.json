@@ -1058,7 +1058,8 @@
     "source": "announcement",
     "tags": [
       "Social"
-    ]
+    ],
+    "announcementUrl": "https://www.instagram.com/notts_septvetsoc/p/DhfPxejozHk/"
   },
   {
     "organiser": "su-120",
@@ -6190,5 +6191,92 @@
       "Dance",
       "Class"
     ]
+  },
+  {
+    "organiser": "su-71",
+    "title": "Beginner archery course · Session 1 of 3",
+    "date": "2027-01-31",
+    "time": "16:30",
+    "venue": "Salle, David Ross Sports Village",
+    "url": "https://su.nottingham.ac.uk/shop?activity_id=71&category_id=2",
+    "source": "announcement",
+    "tags": [
+      "Archery",
+      "Course",
+      "Sport"
+    ],
+    "announcementUrl": "https://www.instagram.com/uon_archery/p/Dhf73n0xI3J/",
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-71",
+    "title": "Beginner archery course · Session 2 of 3",
+    "date": "2027-02-07",
+    "time": "16:30",
+    "venue": "Salle, David Ross Sports Village",
+    "url": "https://su.nottingham.ac.uk/shop?activity_id=71&category_id=2",
+    "source": "announcement",
+    "tags": [
+      "Archery",
+      "Course",
+      "Sport"
+    ],
+    "announcementUrl": "https://www.instagram.com/uon_archery/p/Dhf73n0xI3J/",
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-71",
+    "title": "Beginner archery course · Session 3 of 3",
+    "date": "2027-02-14",
+    "time": "16:30",
+    "venue": "Salle, David Ross Sports Village",
+    "url": "https://su.nottingham.ac.uk/shop?activity_id=71&category_id=2",
+    "source": "announcement",
+    "tags": [
+      "Archery",
+      "Course",
+      "Sport"
+    ],
+    "announcementUrl": "https://www.instagram.com/uon_archery/p/Dhf73n0xI3J/",
+    "endTime": "19:00"
+  },
+  {
+    "organiser": "su-191",
+    "title": "Jummah prayer · University Park",
+    "date": "2027-01-01",
+    "time": "12:30",
+    "venue": "Portland Building, University Park Campus",
+    "url": "https://www.instagram.com/nottsisoc/p/Dhn-S3YFmik/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ],
+    "occurrenceId": "university-park"
+  },
+  {
+    "organiser": "su-191",
+    "title": "Jummah prayer · Jubilee",
+    "date": "2027-01-01",
+    "time": "12:30",
+    "venue": "Xu Yafen Building, Jubilee Campus",
+    "url": "https://www.instagram.com/nottsisoc/p/Dhn-S3YFmik/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ],
+    "occurrenceId": "jubilee"
+  },
+  {
+    "organiser": "su-191",
+    "title": "Jummah prayer · Sutton Bonington",
+    "date": "2027-01-01",
+    "time": "13:00",
+    "venue": "The Barn, Sutton Bonington Campus",
+    "url": "https://www.instagram.com/nottsisoc/p/Dhn-S3YFmik/",
+    "source": "announcement",
+    "tags": [
+      "Faith"
+    ],
+    "occurrenceId": "sutton-bonington"
   }
 ]
